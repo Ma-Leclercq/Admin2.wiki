@@ -42,4 +42,14 @@ De plus, la solution du cloud public correspond parfaitement à notre objectif. 
 
 # **Les différents fournisseurs d'hébergement cloud public :**
 
-Les sites [Iphon]( https://www.iphon.fr/hebergeur/vps), [ouest-france]( https://www.ouest-france.fr/shopping/comparateur/comparatif-des-meilleurs-vps/) et [clubic]( https://www.clubic.com/pro/it-business/hebergement-site-web/hebergement-dedie-internet/article-850338-1-selection-meilleur-hebergement-vps.html) nous présente les meilleurs vps, et [Hostinger]( https://www.hostinger.fr/?utm_medium=affiliate&utm_source=aff5735&utm_campaign=98&session=102b150113bf9fafba26e247e7d13e) et [OVH]( https://www.ovhcloud.com/fr/) se batte pour obtenir la meilleur place.
+Les sites [Iphon]( https://www.iphon.fr/hebergeur/vps), [ouest-france]( https://www.ouest-france.fr/shopping/comparateur/comparatif-des-meilleurs-vps/) et [clubic]( https://www.clubic.com/pro/it-business/hebergement-site-web/hebergement-dedie-internet/article-850338-1-selection-meilleur-hebergement-vps.html) nous présente les meilleurs vps, et [Hostinger]( https://www.hostinger.fr/?utm_medium=affiliate&utm_source=aff5735&utm_campaign=98&session=102b150113bf9fafba26e247e7d13e) et [OVH]( https://www.ovhcloud.com/fr/) se batte pour obtenir la meilleur place : 
+
+Ils sont tous deux en tête du classement, et une étude plus approfondie de ces deux concurrent doit être faite afin de déterminer quel est le meilleur fournisseur.
+
+### OVH vs Hostinger : 
+
+Hostinger | OVH
+--- | ------------- 
+Disponibilité : 
+Temps de chargement de 300-400ms | Temps de chargement 2/3x supérieur à Hostinger
+DataCenter minimum tier 3
