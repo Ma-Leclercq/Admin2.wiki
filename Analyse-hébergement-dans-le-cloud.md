@@ -50,18 +50,19 @@ Ils sont tous deux en tête du classement, et une étude plus approfondie de ces
 
 Hostinger | OVH
 --- | ------------- 
-### Disponibilité : 
+
+**Disponibilité :** 
 Temps de chargement de 300-400ms | Temps de chargement 2/3x supérieur à Hostinger
 DataCenter minimum tier 3
-### Fonctionnalités et outils mis à disposition : 
+**Fonctionnalités et outils mis à disposition : **
 •	Nom de domaine gratuit | Nom de domaine gratuit pendant 1 année
 •	Certificats SSL offert | Protection anti DDOS
 •	Utilisation de LiteSpeed 
 •	Sauvegarde automatique
 •	Stockage SSD
-### Support client :
+**Support client :**
 •	Chat disponible 24h/24 et 7j/7 en français | service par téléphone, mais très lent
 •	De nombreux guides | support client de meilleur qualité contre paiement mensuel supérieur
-### Tarif d’hébergement :
+**Tarif d’hébergement :**
 •	VPS apd de 3.95€/mois | VPS apd de 5.52€/mois
 
