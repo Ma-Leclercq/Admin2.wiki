@@ -26,7 +26,7 @@ Consiste à héberger physiquement les serveurs dans ses propres locaux. Besoin 
 
 Consiste à faire héberger ses serveurs dans un data center professionnel, géré et managé par un prestataire de services numériques. Il consiste à faire fonctionnel un seul serveur physique en plusieurs serveurs virtuels. On arrive à ce résultat via l’intermédiaire d’un Hyperviseur, comme vu en cours.
 
-[Source] reprenant les différents types d'hébergement](https://www.exodata.fr/hebergement-cloud-entreprise)
+[Source] reprenant les différents types d'hébergement(https://www.exodata.fr/hebergement-cloud-entreprise)
 
 En vue de cette analyse, nous pouvons affirmer que, pour le cadre de notre projet, ce qu’il nous est demander, c’est de réaliser ceci :
 
