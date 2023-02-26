@@ -1,9 +1,11 @@
-Il existe différents types d’hébergement :
+Il existe différents types d’hébergement. Avant de choisir une solution parmis les fournisseurs, il faut bien choisir de quel type d'hébergement nous avons besoin. Cette première analyse ci dessous reprend les différentes solutions d'hébergement existant : 
+
+
 1)	## **Le cloud public :**
 
-Permet d’héberger ses données dans des data center industriels accessible simplement et administré par des société privées tels que microsoft, google, OVH .. Les serveurs sont accéssible plubliquement, en libre-service, dans n’importe quel terminal connecté à internet. L’ensemble des ressources sont mutualisé entre tous les utilisateurs
+Permet d’héberger ses données dans des data center industriels accessible simplement et administré par des société privées tels que microsoft, google, OVH .. Les serveurs sont accessible publiquement, en libre-service, dans n’importe quel terminal connecté à internet. L’ensemble des ressources sont mutualisé entre tous les utilisateurs
 L’un des avantages du cloud public réside dans sa simplicité et la rapidité de sa mise en œuvre
-	Meilleure solution d’obtenir un système informatique très opérationnel et efficace.
+Il sagit de la meilleure solution d’obtenir un système informatique très opérationnel et efficace.
 
 2)	## **Le cloud privé :**
 
@@ -12,7 +14,7 @@ Permet d’héberger ses données sur des serveurs dédiées aux besoin d’une 
 ses avantages et son haut niveau de sécurité. Cela convient particulièrement aux exigences des
 entreprises ayant des contraintes de confidentialité ou de protection de données élevées et voulant
 maitrise la chaine de sécurisation elles même.
-	Cette solution est souvent créer par les entreprise sur leurs propres data center, afin d’offrir à leurs collaborateurs/utilisateurs un accès à ce dernier.
+Cette solution est souvent créer par les entreprise sur leurs propres data center, afin d’offrir à leurs collaborateurs/utilisateurs un accès à ce dernier.
 
 
 3)	## **On premise :**
@@ -22,8 +24,9 @@ Consiste à héberger physiquement les serveurs dans ses propres locaux. Besoin 
 
 4)	## **Hébergement externalisé :**
 
-Consiste à faire héberger ses serveurs dans un data center professionnel, géré et managé par un prestataire de services numériques. Il consiste à faire fonctionnel un seul serveur physique en plusieurs serveurs virtuels. On arrive à ce résultat via l’intermédiaire d’un Hyperviseur, comme vu en cours 
-Source : https://www.exodata.fr/hebergement-cloud-entreprise
+Consiste à faire héberger ses serveurs dans un data center professionnel, géré et managé par un prestataire de services numériques. Il consiste à faire fonctionnel un seul serveur physique en plusieurs serveurs virtuels. On arrive à ce résultat via l’intermédiaire d’un Hyperviseur, comme vu en cours.
+
+[Source] reprenant les différents types d'hébergement](https://www.exodata.fr/hebergement-cloud-entreprise)
 
 En vue de cette analyse, nous pouvons affirmer que, pour le cadre de notre projet, ce qu’il nous est demander, c’est de réaliser ceci :
 
