@@ -46,6 +46,8 @@ Les sites [Iphon]( https://www.iphon.fr/hebergeur/vps), [presse-citron](https://
 
 Ils sont tous deux en tête du classement, et une étude plus approfondie de ces deux concurrent doit être faite afin de déterminer quel est le meilleur fournisseur.
 
+Dans un premier temps, le cout de PlanetHoster nous a permis de rapidement le retirer de la liste ; à [35,41€](https://www.planethoster.com/fr/Serveurs-HybridCloud) pour un serveur dédié, le prix était trop élevé afin que nous puissions nous permettre de le sélectionné
+
 ### OVH vs Hostinger : 
 
 Hostinger | OVH
