@@ -1,0 +1,26 @@
+Il existe différents types d’hébergement :
+1)	Le cloud public :
+Permet d’héberger ses données dans des data center industriels accessible simplement et administré par des société privées tels que microsoft, google, OVH .. Les serveurs sont accéssible plubliquement, en libre-service, dans n’importe quel terminal connecté à internet. L’ensemble des ressources sont mutualisé entre tous les utilisateurs
+L’un des avantages du cloud public réside dans sa simplicité et la rapidité de sa mise en œuvre
+	Meilleure solution d’obtenir un système informatique très opérationnel et efficace.
+
+2)	Le cloud privé
+Permet d’héberger ses données sur des serveurs dédiées aux besoin d’une seule entreprise. L’un de
+ses avantages et son haut niveau de sécurité. Cela convient particulièrement aux exigences des
+entreprises ayant des contraintes de confidentialité ou de protection de données élevées et voulant
+maitrise la chaine de sécurisation elles même.
+	Cette solution est souvent créer par les entreprise sur leurs propres data center, afin d’offrir à leurs collaborateurs/utilisateurs un accès à ce dernier.
+3)	On premise
+Consiste à héberger physiquement les serveurs dans ses propres locaux. Besoin de posséder l’ensemble du matériel serveur afin de réaliser ce type d’hébergement. L’un des avantages et d’avoir le contrôle total des données que l’entreprise possède. Un autre avantage est que les serveurs sont toujours disponible peut importe la connecte internet. Le niveau de sécurité de cette méthode est logiquement maximal.
+4)	Hébergement externalisé
+Consiste à faire héberger ses serveurs dans un data center professionnel, géré et managé par un prestataire de services numériques. Il consiste à faire fonctionnel un seul serveur physique en plusieurs serveurs virtuels. On arrive à ce résultat via l’intermédiaire d’un Hyperviseur, comme vu en cours 
+Source : https://www.exodata.fr/hebergement-cloud-entreprise
+
+En vue de cette analyse, nous pouvons affirmer que, pour le cadre de notre projet, ce qu’il nous est demander, c’est de réaliser ceci :
+
+ 
+
+Les services hébergés doivent donc être accessible en interne qu’en externe, par n’importe quel client.
+Nous ne pouvons donc pas être en cloud privé, car impossible de donner l’accès à tous les visiteurs du site. Nous ne pouvons également pas héberger les services sur notre propre cloud (On premise) car nous ne disposons pas de nos serveurs propres. Il est donc impossible de faire de l’hébergement externalisé, car nous n’avons pas de serveur sur lequel installer un hyperviseur.
+
+De plus, la solution du cloud public correspond parfaitement à notre objectif. C’est donc sur ce type d’hébergement que nous partirons. Au niveau du cloud public, nous avons plusieurs fournisseurs
