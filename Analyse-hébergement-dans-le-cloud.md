@@ -38,3 +38,6 @@ Les services hébergés doivent donc être accessible en interne qu’en externe
 Nous ne pouvons donc pas être en cloud privé, car impossible de donner l’accès à tous les visiteurs du site. Nous ne pouvons également pas héberger les services sur notre propre cloud (On premise) car nous ne disposons pas de nos serveurs propres. Il est donc impossible de faire de l’hébergement externalisé, car nous n’avons pas de serveur sur lequel installer un hyperviseur.
 
 De plus, la solution du cloud public correspond parfaitement à notre objectif. C’est donc sur ce type d’hébergement que nous partirons. Au niveau du cloud public, nous avons plusieurs fournisseurs
+
+
+# **Les différents fournisseurs d'hébergement cloud public :**
