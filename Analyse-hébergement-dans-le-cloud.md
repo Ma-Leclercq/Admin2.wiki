@@ -1,18 +1,27 @@
 Il existe différents types d’hébergement :
-1)	Le cloud public :
+1)	## **Le cloud public :**
+
 Permet d’héberger ses données dans des data center industriels accessible simplement et administré par des société privées tels que microsoft, google, OVH .. Les serveurs sont accéssible plubliquement, en libre-service, dans n’importe quel terminal connecté à internet. L’ensemble des ressources sont mutualisé entre tous les utilisateurs
 L’un des avantages du cloud public réside dans sa simplicité et la rapidité de sa mise en œuvre
 	Meilleure solution d’obtenir un système informatique très opérationnel et efficace.
 
-2)	Le cloud privé
+2)	## **Le cloud privé : **
+
+
 Permet d’héberger ses données sur des serveurs dédiées aux besoin d’une seule entreprise. L’un de
 ses avantages et son haut niveau de sécurité. Cela convient particulièrement aux exigences des
 entreprises ayant des contraintes de confidentialité ou de protection de données élevées et voulant
 maitrise la chaine de sécurisation elles même.
 	Cette solution est souvent créer par les entreprise sur leurs propres data center, afin d’offrir à leurs collaborateurs/utilisateurs un accès à ce dernier.
-3)	On premise
+
+
+3)	## **On premise :**
+
+
 Consiste à héberger physiquement les serveurs dans ses propres locaux. Besoin de posséder l’ensemble du matériel serveur afin de réaliser ce type d’hébergement. L’un des avantages et d’avoir le contrôle total des données que l’entreprise possède. Un autre avantage est que les serveurs sont toujours disponible peut importe la connecte internet. Le niveau de sécurité de cette méthode est logiquement maximal.
-4)	Hébergement externalisé
+
+4)	## **Hébergement externalisé : **
+
 Consiste à faire héberger ses serveurs dans un data center professionnel, géré et managé par un prestataire de services numériques. Il consiste à faire fonctionnel un seul serveur physique en plusieurs serveurs virtuels. On arrive à ce résultat via l’intermédiaire d’un Hyperviseur, comme vu en cours 
 Source : https://www.exodata.fr/hebergement-cloud-entreprise
 
