@@ -28,9 +28,11 @@ Consiste à faire héberger ses serveurs dans un data center professionnel, gér
 
 [Source](https://www.exodata.fr/hebergement-cloud-entreprise) reprenant les différents types d'hébergement
 
-En vue de cette analyse, nous pouvons affirmer que, pour le cadre de notre projet, ce qu’il nous est demander, c’est de réaliser ceci :
 
- 
+
+Au vue de cette analyse, nous pouvons affirmer que, pour le cadre de notre projet, ce qu’il nous est demander, c’est de réaliser ceci :
+
+ ![type d'hébergement](https://user-images.githubusercontent.com/64102236/221421121-38f73b70-1fae-4bfb-9a83-2caba3e7b661.png)
 
 Les services hébergés doivent donc être accessible en interne qu’en externe, par n’importe quel client.
 Nous ne pouvons donc pas être en cloud privé, car impossible de donner l’accès à tous les visiteurs du site. Nous ne pouvons également pas héberger les services sur notre propre cloud (On premise) car nous ne disposons pas de nos serveurs propres. Il est donc impossible de faire de l’hébergement externalisé, car nous n’avons pas de serveur sur lequel installer un hyperviseur.
