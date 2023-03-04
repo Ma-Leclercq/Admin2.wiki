@@ -72,10 +72,10 @@ QMail | Logiciel Libre | Complète | Unix
 # Source
 Titre | Lien
 --- | ---
-1. 14 Best Mail Servers for Linux | https://cloudzy.com/best-linux-mail-servers/
-2. 12 Best Self-Hosted Email Server Platforms to Use | https://geekflare.com/self-hosted-email-server/
-3. 19 Free open-source email servers for enterprise and individuals | https://medevel.com/list-os-mail-server/
-4. Sendmail Wikipedia | https://fr.wikipedia.org/wiki/Sendmail
-5. Exim - Wikipédia | https://fr.wikipedia.org/wiki/Exim
-6. Postfix - Wikipédia | https://fr.wikipedia.org/wiki/Postfix
-7. QMail - Wikipédia | https://fr.wikipedia.org/wiki/Qmail
+14 Best Mail Servers for Linux | https://cloudzy.com/best-linux-mail-servers/
+12 Best Self-Hosted Email Server Platforms to Use | https://geekflare.com/self-hosted-email-server/
+19 Free open-source email servers for enterprise and individuals | https://medevel.com/list-os-mail-server/
+Sendmail Wikipedia | https://fr.wikipedia.org/wiki/Sendmail
+Exim - Wikipédia | https://fr.wikipedia.org/wiki/Exim
+Postfix - Wikipédia | https://fr.wikipedia.org/wiki/Postfix
+QMail - Wikipédia | https://fr.wikipedia.org/wiki/Qmail
