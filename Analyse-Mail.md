@@ -4,6 +4,8 @@ Mr Cooper aimerait :
 * Disposer de 2 adresse mails génériques contact@woodytoys.be, redirigée chez la secrétaire et b2b@woodytoys.be, redirigée sur les commerciaux
 * Que les employés puissent envoyer et consulter leurs mails à l'aide d'un client mail classique de type lourd et qu'ils puissent aussi le faire à distance
 
+Pour ce faire, il nous faudra donc un serveur SMTP pour l'envoi des messages et un serveur POP3/IMAP pour les récupérer et les lire
+
 # Identification et comparaison des solutions possibles
 
 ## SMTP (Simple Mail Transfer Protocol)
