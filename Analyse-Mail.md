@@ -61,7 +61,7 @@ C'est l'un des plus utilisés, une des meilleures alternatives à Sendmail. Il e
 * Tourne sur plusieurs OS tels que Linux et MacOS
 * Gestion des listes de diffusion personnalisées et prise en charge de la prévention automatique des boucles de diffusion
 
-## POP3 / IMAP (Internet Message Access Protocol)
+## POP3 (Post Office Protocol) / IMAP (Internet Message Access Protocol)
 ### Dovecot 
 Il est considéré comme l'un des meilleurs serveur POP3/IMAP avec ses hautes performances.
 
