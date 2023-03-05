@@ -59,7 +59,49 @@ C'est l'un des plus utilisés, une des meilleures alternatives à Sendmail. Il e
 * Tourne sur plusieurs OS tels que Linux et MacOS
 * Gestion des listes de diffusion personnalisées et prise en charge de la prévention automatique des boucles de diffusion
 
+## POP3 / IMAP (Internet Message Access Protocol)
+### Dovecot 
+Il est considéré comme l'un des meilleurs serveur POP3/IMAP avec ses hautes performances.
+
+* Mode d'authentification flexible
+* Indexe les mailbox en toutes transparence
+* Offre une compatibilité avec les outils de gestion de mailbox actuels
+* Prend en charge plusieurs DB
+* Permet la migration des données d'un serveur POP3 à un serveur IMAP
+* Centré sécurité
+* Admin Friendly
+
+### hMailServer
+Serveur SMTP, POP3 et IMAP assez puissant. Centré uniquement sur Windows
+
+* Serveur SMTP, POP3 et IMAP
+* Prend en charge plusieurs DB
+* Prend en charge plusieurs domaines/alias
+* SSL
+* Anti-Spam
+* Filtreur
+
+### CyrusMailServer
+C'est un serveur assez populaire faisant uniquement du IMAP
+
+* Rapide
+* Sécurisé 
+* Prend en charge beaucoup de protocoles et de méthodes d'authentification
+* Server-side filtreur de mail
+* Grande évolutivité
+
+### Apache James
+Serveur POP3, IMAP, SMTP assez robuste et connu
+
+* SMTP, POP3 / IMAP
+* Beaucoup de moyen d'administrer
+* Possibilité de créer ses propres code de traitement des mails
+* Filtreur de spam
+* Possibilité de classer les mails en fonction de critère
+
 # Comparatif
+
+## SMTP
 
 Programme | Prix | Doc | OS 
 --- | --- | --- | ---
@@ -68,6 +110,20 @@ Citadel | OpenSource | Complète | Unix
 Exim | OpenSource | Très complète | Unix
 Postfix | OpenSource | Très complète | Unix - MacOs
 QMail | Logiciel Libre | Complète | Unix
+
+## POP3 / IMAP
+
+Programme | Prix | Doc | OS
+--- | --- | --- | ---
+Dovecot | OpenSource | Très complète | Unix
+hMailServer | OpenSource | Complète | Windows
+CyrusMailServer | OpenSource | Complète | Unix
+Apache James | OpenSource | Complète | Needs Java
+
+# Choix et justificatif
+Ayant bien analysé toutes les possibilités, nous allons partir sur Postfix pour le SMTP car il est très populaire donc possède une très grande documentation, il est opensource donc gratuit, il tourne sur Linux. Il est orienté sur la sécurité ce qui en fait un serveur de premier choix. Cependant il ne gère que le SMTP (l'envoi de mail), c'est pourquoi il nous faut un serveur IMAP/POP3 pour pouvoir les consulter.
+
+Pour ce qui est du serveur POP3/IMAP, il n'y a pas photo, Dovecot est celui qui se démarque le plus des autres. Il est très complet avec une grande communauté donc encore une fois beaucoup de doc. De plus, il est opensource et aussi orienté sécurité. Au niveau administration, vu qu'il est admin friendly, c'est assez facile de le gérer.
 
 # Source
 Titre | Lien
@@ -79,3 +135,8 @@ Sendmail Wikipedia | https://fr.wikipedia.org/wiki/Sendmail
 Exim - Wikipédia | https://fr.wikipedia.org/wiki/Exim
 Postfix - Wikipédia | https://fr.wikipedia.org/wiki/Postfix
 QMail - Wikipédia | https://fr.wikipedia.org/wiki/Qmail
+Dovecot - Wikipédia | https://fr.wikipedia.org/wiki/Dovecot
+hMailServer |https://fr.wikipedia.org/wiki/HMailServer
+Comparison of mail Servers | https://en.wikipedia.org/wiki/Comparison_of_mail_servers
+Cyrus IMAP Server - Wikipédia | https://en.wikipedia.org/wiki/Cyrus_IMAP_server
+Apache James - Wikipédia | https://en.wikipedia.org/wiki/Apache_James
