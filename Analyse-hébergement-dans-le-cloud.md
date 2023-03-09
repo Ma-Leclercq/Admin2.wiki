@@ -83,5 +83,6 @@ VPS apd de 3.95€/mois | VPS apd de 5.52€/mois
 Afin de récupérer le produit, les identifiants seront envoyés par mail à l'adresse email lié aux comptes ayant effectué l'achat.
 
 Ils seront composé d'une adresse IP, un nom d'utilisateur et d'un mot de passe. Une fois disponible, nous devrons configurer l'authentification par clé SSH afin de sécuriser l'accès. Nous allons également ajouter ```fail2ban``` afin de lui ajouter une couche de sécurité supplémentaire.
+
 --- 
 [SOURCE](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#analyse-dhébergement-cloud-)
