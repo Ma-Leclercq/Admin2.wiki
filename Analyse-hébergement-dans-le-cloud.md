@@ -1,4 +1,8 @@
-Il existe différents types d’hébergement. Avant de choisir une solution parmis les fournisseurs, il faut bien choisir de quel type d'hébergement nous avons besoin. Cette première analyse ci dessous reprend les différentes solutions d'hébergement existant : 
+Auteur : **Carlier Logan**
+Classe : **2TM-MES-1**
+
+
+Il existe différents types d’hébergement. Avant de choisir une solution parmis les fournisseurs, il faut bien choisir de quel type d'hébergement nous avons besoin. Cette première analyse ci dessous reprend les différentes solutions d'hébergement existant: 
 
 
 ## **1)	Le cloud public :**
