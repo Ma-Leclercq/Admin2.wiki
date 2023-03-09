@@ -2,7 +2,8 @@
 
 
 
-![333310805_6248833878470720_5071133956593272641_n](https://user-images.githubusercontent.com/64102236/224108891-bf2dddf6-f843-493a-b1c1-2bba0ffa58a1.png)
+![333435157_914702449847064_7139551176778666569_n](https://user-images.githubusercontent.com/64102236/224118396-cea33901-d10c-4100-8b82-0210fcb20490.png)
+
 
 ## **Justification du schéma** : 
 
