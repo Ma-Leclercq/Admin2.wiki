@@ -1,10 +1,10 @@
-**Schéma réseau : **
+**Schéma réseau** : 
 
 
 
 ![333310805_6248833878470720_5071133956593272641_n](https://user-images.githubusercontent.com/64102236/224108891-bf2dddf6-f843-493a-b1c1-2bba0ffa58a1.png)
 
-**Justification du schéma : **
+**Justification du schéma** : 
 
 Nous devons découper notre schéma réseau en 3 parties : Une trusted zone, une DMZ et une User Zone.
 
