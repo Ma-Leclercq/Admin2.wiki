@@ -80,6 +80,8 @@ VPS apd de 3.95€/mois | VPS apd de 5.52€/mois
  ---
 => Au vue de cette comparaison, nous allons partir chez **Hostinger**. Ils proposent un meilleur service, pour moins cher. Le service client est un critère important en cas de problèe. De plus, pour le fonctionnement du site, nous avons besoin d'un nom de domaine. Chez OVH, nous ne l'avons que pour 1an, tandis que chez Hostinger, il est à vie. Les deux fournisseurs proposent un certificat SSL, nécessaire pour passer le site en HTTPS.
 
+Afin de récupérer le produit, les identifiants seront envoyés par mail à l'adresse email lié aux comptes ayant effectué l'achat.
 
+Ils seront composé d'une adresse IP, un nom d'utilisateur et d'un mot de passe. Une fois disponible, nous devrons configurer l'authentification par clé SSH afin de sécuriser l'accès. Nous allons également ajouter ```fail2ban``` afin de lui ajouter une couche de sécurité supplémentaire.
 --- 
 [SOURCE](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#analyse-dhébergement-cloud-)
