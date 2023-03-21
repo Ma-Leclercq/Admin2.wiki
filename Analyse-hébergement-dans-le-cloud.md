@@ -78,7 +78,16 @@ VPS apd de 3.95€/mois | VPS apd de 5.52€/mois
 
 
  ---
-=> Au vue de cette comparaison, nous allons partir chez **Hostinger**. Ils proposent un meilleur service, pour moins cher. Le service client est un critère important en cas de problèe. De plus, pour le fonctionnement du site, nous avons besoin d'un nom de domaine. Chez OVH, nous ne l'avons que pour 1an, tandis que chez Hostinger, il est à vie. Les deux fournisseurs proposent un certificat SSL, nécessaire pour passer le site en HTTPS.
+=> Au vue de cette comparaison, tout laisserait à croire qu'Hostinger est le choix parfait. Hélas, malgré les nombreux articles mettant en avant ses avantages, nous n'avons trouvé aucune offre "rentable" chez ce fournisseur. 
+
+En effet, toute les offres proposées par les sites n'ont pas été trouvées. Au prix des tarifs, nous sommes partit chez OVH. 
+
+Hostinger propose des offres au mois ou à l'année, mais pas par tanche de mois. Nous avons besoin d'un VPS pour une durée de 3mois.
+
+OVH lui, nous proposes de louer un VPS pour des durées que l'on peut choisir. Nous avons donc pris pour une durée de 3mois, pour un prix plus avantageux (12.51€ pour la location d'un VPS pour une durée de 3mois, contre 8.99€ pour la location au mois chez Hostinger (sinon location pour une année, ne correspond pas à notre besoin).
+
+Nous avons donc opter pour l'option de l'hébergeur chez OVH. 
+
 
 Afin de récupérer le produit, les identifiants seront envoyés par mail à l'adresse email lié aux comptes ayant effectué l'achat.
 
