@@ -146,6 +146,9 @@ service dovecot reload
 
 Pour le tester, nous pouvons nous connecter sur le port 110 de notre serveur mail:
 
+![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/56ddf694-a103-422c-9799-e27d9a29a776)
+
+Dans cet exemple, on se connecte bien au port 110 de notre service mail afin de se connecter à notre boite mail à l'aide de nos identifiants (utilisateur et mot de passe de l'utilisateur) afin d'y accéder, et de les lire.
 
 Nous pouvons également vérifier que nous pouvons nous connecter à une application de messagerie mail à l'aide de notre compte, afin de vérifier que l'on reçoit bien les emails.
 
