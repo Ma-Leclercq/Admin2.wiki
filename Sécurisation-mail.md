@@ -183,6 +183,8 @@ smtpd_milters = inet:127.0.0.1:8892
 non_smtpd_milters = inet:127.0.0.1:8891
 ```
 
+----
+
 10) Vérification
 
 Nous redémarrons à présent le service postfix et opendkim, et nous pouvons constaté qu'opendkim est convenablement configuré:
