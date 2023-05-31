@@ -40,4 +40,7 @@ Précise quoi faire du mail problématique. Plusieurs options sont possibles:
 
 - rua : précise la personne à notifier en cas de problèmes avec un email non validé.
 
+![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/f0a3461b-a006-4e93-9a4f-7c5e1bbf5533)
+
+
 ## DKIM
