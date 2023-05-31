@@ -9,6 +9,10 @@
 - [Analyse sur l'hébergement dans le cloud](https://github.com/Ma-Leclercq/Admin2/wiki/Analyse-hébergement-dans-le-cloud)
 - [Analyse Mail](https://github.com/Ma-Leclercq/Admin2/wiki/Analyse-Mail)
 
+## Configuration
+
+- [Configuration mail](https://github.com/Ma-Leclercq/Admin2/wiki/Configuration-du-mail)
+
 ## Bibliographie
 
 [Bibliographie](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie)
