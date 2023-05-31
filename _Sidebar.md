@@ -8,6 +8,7 @@
 - [Schéma de l'infrastructure de conteneurisation](https://github.com/Ma-Leclercq/Admin2/wiki/Schéma-de-l'infrastructure-de-conteneurisation)
 - [Analyse sur l'hébergement dans le cloud](https://github.com/Ma-Leclercq/Admin2/wiki/Analyse-hébergement-dans-le-cloud)
 - [Analyse Mail](https://github.com/Ma-Leclercq/Admin2/wiki/Analyse-Mail)
+- [Analyse Web](https://github.com/Ma-Leclercq/Admin2/wiki/Analyse-Web)
 
 ## Configuration
 
