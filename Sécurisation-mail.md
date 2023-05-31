@@ -237,7 +237,7 @@ nano /etc/spamassassin/local.cf
 ```
 
 
-Notre fichier spamassassin est disponible [ici](https://github.com/Ma-Leclercq/Admin2/blob/main/mail/spamassassin/local.cf)
+Notre fichier local.cf est disponible [ici](https://github.com/Ma-Leclercq/Admin2/blob/main/mail/spamassassin/local.cf)
 
 6) Intégration de spamassassin dans postfix
 
