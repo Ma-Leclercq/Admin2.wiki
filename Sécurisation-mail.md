@@ -42,6 +42,13 @@ Nous devons le configurer afin que ce dernier ne soit pas Open relay
 
 ## Chiffrement
 
+Pour le chiffrement, nous avons utiliser **certbot** afin d'obtenir un certificat, et de l'utiliser lors des échanges afin de chiffrer les échanges mails.
+
+Nous pouvons voir qu'ils sont bien chiffrer à l'aide de cette image:
+
+![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/24f336e5-b8ad-485b-97b6-02913ac980c4)
+
+
 ## SPF
 
 Pour la configuration de SPF, c'est relativement facile. Nous avons simplement rajouter à notre fichier de zone un champs TXT qui précise les adresses autorisées à émettre un mail de notre domaine : 
