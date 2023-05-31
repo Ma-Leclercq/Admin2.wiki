@@ -14,7 +14,7 @@
 - [Configuration DNS](https://github.com/Ma-Leclercq/Admin2/wiki/Configuration-DNS)
 - [Configuration Web](https://github.com/Ma-Leclercq/Admin2/wiki/Configuration-web)
 - [Configuration Mail](https://github.com/Ma-Leclercq/Admin2/wiki/Configuration-du-mail)
-- [Configuration Service interne](https://github.com/Ma-Leclercq/Admin2/wiki/Service-interne)
+- [Configuration Service Interne](https://github.com/Ma-Leclercq/Admin2/wiki/Service-interne)
 
 ## Sécurité 
 
@@ -27,7 +27,7 @@
 - [Vidéo DNS](https://github.com/Ma-Leclercq/Admin2/wiki/Vid%C3%A9o-DNS)
 - [Vidéo Web](https://github.com/Ma-Leclercq/Admin2/wiki/Vid%C3%A9o-Web)
 - [Vidéo Mail](https://github.com/Ma-Leclercq/Admin2/wiki/Vid%C3%A9o-Mail)
-- [Vidéo Intranet](https://github.com/Ma-Leclercq/Admin2/wiki/Vid%C3%A9o-Intranet)
+- [Vidéo Service Interne](https://github.com/Ma-Leclercq/Admin2/wiki/Vid%C3%A9o-Intranet)
 
 ## Bibliographie
 
