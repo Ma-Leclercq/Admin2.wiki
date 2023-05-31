@@ -11,9 +11,9 @@
 - [Analyse Web](https://github.com/Ma-Leclercq/Admin2/wiki/Analyse-Web)
 
 ## Configuration
-
-- [Configuration mail](https://github.com/Ma-Leclercq/Admin2/wiki/Configuration-du-mail)
+- [Configuration DNS](https://github.com/Ma-Leclercq/Admin2/wiki/Configuration-DNS)
 - [Configuration web](https://github.com/Ma-Leclercq/Admin2/wiki/Configuration-web)
+- [Configuration mail](https://github.com/Ma-Leclercq/Admin2/wiki/Configuration-du-mail)
 
 ## Sécurité 
 
