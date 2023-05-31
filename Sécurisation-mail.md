@@ -236,6 +236,17 @@ Pour finir, nous changeons les permissions du fichier postfix :
 chmod -R 755 /etc/postfix
 ```
 
+9) Test
+
+Afin de tester notre configuration, nous pouvons utiliser des en-tête défini comme spam:
+
+* XJS*C4JDBQADN1.NSBN3*2IDNEN*GTUBE-STANDARD-ANTI-UBE-TEST-EMAIL*C.34X
+
+Résultat: 
+
+![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/70b5c8ed-23b6-42b8-8fd4-9d568a4143f8)
+
+
 
 
 
