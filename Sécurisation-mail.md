@@ -273,6 +273,8 @@ Pour finir, nous changeons les permissions du fichier postfix :
 chmod -R 755 /etc/postfix
 ```
 
+-------
+
 9) Test
 
 Afin de valider la configuration de spamassassin, nous allons envoyé un mail contenant du spam afin de vérifier que notre serveur mail le détecte bien comme spam.
@@ -295,6 +297,8 @@ Comme nous pouvons le voir, ce mail a bien été détecter comme spam.
 Nous voyons bien qu'avec l'outil [MXToolBox] que notre serveur mail n'est pas Open Relay :
 
 ![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/3de7584d-776f-40ca-9ba7-6da0286ebeb2)
+
+-------
 
 # Validation de la sécurité
 
