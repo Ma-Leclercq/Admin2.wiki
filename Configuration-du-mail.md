@@ -115,7 +115,7 @@ Afin de commencer la configuration de dovecot, nous suivons les étapes suivante
 
 2.1) [dovecot.conf](https://github.com/Ma-Leclercq/Admin2/blob/main/mail/dovecot/dovecot.conf)
 
-Dans ce fichier, nous précisons uniquement les protocols que nous autorisons: 
+Dans ce fichier (/etc/dovecot/dovecot.conf), nous précisons uniquement les protocols que nous autorisons: 
 
 ```
 protocols = pop3 imap smtp
@@ -124,7 +124,7 @@ protocols = pop3 imap smtp
 
 Nous allons ensuite configurer les fichiers se trouvant dans le dossier conf.d. Nous commençons par le fichier 10-mail.conf.
 
-Dedans, nous précisons l'emplacement des boites mail ainsi que d'autre informations supplémentaire nécessaires liés aux mails eux même.
+Dedans, nous précisons l'emplacement des boites mail ainsi que d'autre informations supplémentaires nécessaires liés aux mails eux même.
 
 Le fichier de configuration est disponible [ici](https://github.com/Ma-Leclercq/Admin2/blob/main/mail/dovecot/10-mail.conf).
 
