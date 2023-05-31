@@ -72,3 +72,18 @@ Date de consultation : 26 février 2023
 
 Lien de l'article : https://www.planethoster.com/fr/Serveurs-HybridCloud
 
+## Analyse des configurations:
+
+### Source mail:
+
+#### source 1: 
+
+Titre de l'article: Linux Postfix Mail Server | Dovecot Email Server Install & Configure Easy Steps
+
+Date de consultation: 8 mai 2023
+
+Auteur de l'artcile: NB Tech Support
+
+Lien de l'article: https://www.youtube.com/watch?v=kdcUfw5vJKY
+
+
