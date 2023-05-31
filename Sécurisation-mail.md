@@ -48,6 +48,7 @@ Nous pouvons voir qu'ils sont bien chiffrer à l'aide de cette image:
 
 ![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/24f336e5-b8ad-485b-97b6-02913ac980c4)
 
+[source](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-1)
 
 ## SPF
 
@@ -56,12 +57,15 @@ Pour la configuration de SPF, c'est relativement facile. Nous avons simplement r
 
 ``` @       IN      TXT      "v=spf1 ip4:172.17.0.4 ip4:172.17.0.1 ip4:51.254.96.106 -all" ```
 
+Dans notre cas, nous n'autorisons que les containers et notre VPS à envoyer des mails aux noms du domaine
+
 -----
 
 Preuve de l'implémentation de SPF pour notre domaine : mmes-1.ephec-ti.be
 
 ![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/acae80a6-9a5c-4c84-ab5d-85fa7cc25f08)
 
+[source](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-4)
 
 ## DMARC
 
@@ -98,6 +102,7 @@ Preuve de l'implémentation de DMARC pour notre domaine : mmes-1.ephec-ti.be
 
 ![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/f0a3461b-a006-4e93-9a4f-7c5e1bbf5533)
 
+[source](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-5)
 
 ## DKIM
 
@@ -200,6 +205,8 @@ Nous redémarrons à présent le service postfix et opendkim, et nous pouvons co
 
 Comme on peut le voir, opendkim a bien signer le mail, ce qui confirme la configuration de DKIM
 
+[source](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-2)
+
 ## Spamassassin
 
 Spamassassin est un logiciel ...
@@ -301,11 +308,15 @@ XJS*C4JDBQADN1.NSBN3*2IDNEN*GTUBE-STANDARD-ANTI-UBE-TEST-EMAIL*C.34X
 
 Comme nous pouvons le voir, ce mail a bien été détecter comme spam.
 
+[source](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-3)
+
 ## Non Open Relay
 
 Nous voyons bien qu'avec l'outil [MXToolBox] que notre serveur mail n'est pas Open Relay :
 
 ![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/3de7584d-776f-40ca-9ba7-6da0286ebeb2)
+
+[source](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-mail)
 
 -------
 
