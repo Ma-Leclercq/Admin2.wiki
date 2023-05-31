@@ -277,7 +277,7 @@ chmod -R 755 /etc/postfix
 
 -------
 
-9) Test
+9) Validation
 
 Afin de valider la configuration de spamassassin, nous allons envoyé un mail contenant du spam afin de vérifier que notre serveur mail le détecte bien comme spam.
 
