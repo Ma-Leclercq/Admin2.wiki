@@ -59,3 +59,99 @@ Preuve de l'implémentation de DMARC pour notre domaine : mmes-1.ephec-ti.be
 
 
 ## DKIM
+
+Pour DKIM, ce fût réellement très compliqué pour l'implémenter. 
+Nous y sommes cependant parvenu. Afin de configurer DKIM, nous devons installer **opendkim**
+
+```apt install opendkim```
+
+
+Par la suite, nous testons le service, afin de vérifier que ce dernier se lance bien. A l'aide de la commande 
+
+``` service opendkim start ```
+
+nous ne sommes jamais parvenu à le lancer. C'est pourquoi nous avons installer **systemctl**
+
+```apt install systemctl```
+
+Par la suite, grâce à systemctl, nous sommes parvenu à lancer le service (_systemctl start opendkim_). Il faut à présent le configurer.
+
+Nous commencer par créer un dossier nommé **opendkim**.
+
+C'est à l'intérieur de celui ci que nous allons créer les fichiers nécessaire à la mise en place d'opendkim.
+
+1) Nous commençons par nous rendre dans ce dossier et nous utilisons la commande pour nous générer une paire de clé nécessaire à opendkim: 
+
+```opendkim-genkey -s mail -d mmes-1.ephec-ti.be```
+
+Cette commande nous crée deux clés. Une nommée _mail.private_  et l'autre _mail.txt_.
+
+2) Nous changeons l'appartenance de la clé privée pour l'utilsateur **opendkim**: 
+
+```chown opendkim:opendkim mail.private```
+
+* résultat:  
+![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/6b923e46-c6aa-425f-9c40-82791d9b54e8)
+
+
+3) Nous récupérons le contenu du fichier **mail.txt**
+
+Nous allons collé le contenu de cette clé dans notre fichier de zone de notre SOA public.
+
+exemple: 
+![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/54ebafc7-a3f8-45aa-8577-e372aa07d9ff)
+
+
+4) Passons à la configuration de notre fichier de configuration d'opendkim
+
+On édite le fichier /etc/opendkim.conf et nous l'adaptons à notre projet (à prioris, toute les lignes changées sont identiques à tous les projets opendkim, aucune ligne changée n'est uniquement pour notre domaine)
+
+Le fichier opendkim.conf est disponible [ici](https://github.com/Ma-Leclercq/Admin2/blob/main/mail/opendkim/opendkim.conf).
+
+5) Nous allons éditez le fichier /etc/default/[opendkim](https://github.com/Ma-Leclercq/Admin2/blob/main/mail/opendkim/opendkim)
+
+Nous mettons en commentaire la ligne 20 et décommentons la ligne 24 : SOCKET=inet:12345@127.0.0.1
+
+6) Création du fichier [TrustedHosts](https://github.com/Ma-Leclercq/Admin2/blob/main/mail/opendkim/TrustedHosts)
+
+Nous nous rendons dans le répertoire **/etc/opendkim** et nous créons le fichier TrustedHosts, puis nous l'éditons: 
+
+```
+127.0.0.1
+localhost
+*.mmes-1.ephec-ti.be
+``` 
+
+Ce fichier que nous avons inclus dans le fichier opendkim.conf précise les hôtes de confiances liés à notre service DKIM
+
+7) Création du fichier [KeyTable](https://github.com/Ma-Leclercq/Admin2/blob/main/mail/opendkim/KeyTable) 
+
+Dans ce fichier, nous allons préciser l'emplacement de la clé privé: 
+
+```mail._domainkey.mmes-1.ephec-ti.be mmes-1.ephec-ti.be:mail:/etc/opendkim/mail.private```
+
+Encore une fois, KeyTable a inclus à notre fichier opendkim.conf
+
+8) Création du fichier [SigningTable](https://github.com/Ma-Leclercq/Admin2/blob/main/mail/opendkim/SigningTable) 
+
+Dans ce fichier, nous allons ajouter le contenu suivant: 
+
+``` *@mmes-1.ephec-ti.be	dkimkey._domainkey.mmes-1.ephec-ti.be ```
+
+9) Changement dans /etc/postfix/[main.cf](https://github.com/Ma-Leclercq/Admin2/blob/main/mail/postfix/main.cf)
+
+Ajout de ces 4 lignes à la fin du fichier main.cf afin de finaliser l'installation de DKIM et d'opendkim: 
+
+``` 
+milter_protocol = 6
+milter_default_action = accept
+smtpd_milters = inet:127.0.0.1:8892
+non_smtpd_milters = inet:127.0.0.1:8891
+```
+
+10) Vérification
+
+Nous redémarrons à présent le service postfix et opendkim, et nous pouvons constaté qu'opendkim est convenablement configuré:
+
+
+
