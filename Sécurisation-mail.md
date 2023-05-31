@@ -65,7 +65,7 @@ Preuve de l'implémentation de SPF pour notre domaine : mmes-1.ephec-ti.be
 
 ![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/acae80a6-9a5c-4c84-ab5d-85fa7cc25f08)
 
-[source](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-4)
+[source](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-4) + cours théorique
 
 ## DMARC
 
@@ -102,7 +102,7 @@ Preuve de l'implémentation de DMARC pour notre domaine : mmes-1.ephec-ti.be
 
 ![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/f0a3461b-a006-4e93-9a4f-7c5e1bbf5533)
 
-[source](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-5)
+[source](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-5) + cours théorique
 
 ## DKIM
 
