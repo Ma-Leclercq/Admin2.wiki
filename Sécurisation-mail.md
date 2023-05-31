@@ -26,19 +26,25 @@ Voici le champs TXT pour DMARC que nous avons implémenter dans le cadre du proj
 
 ```_dmarc  IN      TXT     "v=DMARC1; p=reject; pct=100; rua=mailto:logan@mmes-1.ephec-ti.be"```
 
-- v=DMARC1 précise la version de DMARC à utiliser. Ici, nous utilisons la version 1
+### v=DMARC1 
 
-- p : 
+Il précise la version de DMARC à utiliser. Ici, nous utilisons la version 1
 
-Précise quoi faire du mail problématique. Plusieurs options sont possibles: 
+### p  
+
+Il précise quoi faire du mail problématique. Plusieurs options sont possibles: 
 
 - reject : rejet du mail problématique
 - quarantaine : mise en quarantaine du mail problématique
 - none : aucune mesure n'est prise en compte et les messages ne sont pas examinés.
 
-- pct : précise le pourcentage de filtrages des mails entrants
+### pct
 
-- rua : précise la personne à notifier en cas de problèmes avec un email non validé.
+Précise le pourcentage de filtrages des mails entrants
+
+### rua 
+
+Il précise la personne à notifier en cas de problèmes avec un email non validé.
 
 ![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/f0a3461b-a006-4e93-9a4f-7c5e1bbf5533)
 
