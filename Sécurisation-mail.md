@@ -48,7 +48,7 @@ Précise le pourcentage de filtrages des mails entrants
 
 ### rua 
 
-Il précise la personne à notifier en cas de problèmes avec un email non validé.
+Il précise la personne à qui envoyer le rapport d'erreur lors de la non validation d'un email.
 
 
 -----
