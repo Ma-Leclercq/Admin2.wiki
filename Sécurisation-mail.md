@@ -252,5 +252,5 @@ Résultat:
 
 Afin de vérifier la sécurité de notre service mail, nous avons utiliser MxToolBox.
 
-Voici le [résultat](https://mxtoolbox.com/SuperTool.aspx?action=mx%3am1-3.ephec.ti.be&run=toolpage)
+Voici le [résultat](https://mxtoolbox.com/SuperTool.aspx?action=mx%3agmail.com&run=toolpage)
 
