@@ -86,4 +86,42 @@ Auteur de l'artcile: NB Tech Support
 
 Lien de l'article: https://www.youtube.com/watch?v=kdcUfw5vJKY
 
+### source 2: 
 
+Titre de l'article: Mail Server on Ubuntu with Postfix Dovecot MariaDB -Part 7 - Install and Configure DKIM with Postfix
+
+Date de consultation: 27 mai 2025
+
+Auteur de l'article: Happy Ghost 
+
+Lien de l'article: https://www.youtube.com/watch?v=OxuDwG8u3W8
+
+### source 3: 
+
+Titre de l'article: Mail Server with Postfix Dovecot MariaDB - Part 8 - Install and Integrate SpamAssassin with Postfix
+
+Date de consultation: 28 mai 2023
+
+Auteur de l'article: Happy Ghost
+
+Lien de l'article: https://www.youtube.com/watch?v=XQtZmaOXuqw 
+
+### source 4: 
+
+Titre de l'article: Qu’est-ce que SPF ? Configuration, vérification et monitoring.
+
+Date de consultation: 23 mai 2023
+
+Auteur de l'article: [Thierry Fousse](https://dribbble.com/thierryfousse)
+
+Lien de l'article: https://www.badsender.com/2020/07/30/definition-spf-configuration-verification-monitoring/
+
+### source 5: 
+
+Titre de l'article: What is a DMARC DNS Record?
+
+Date de consultation: 24 mai 2023
+
+Auteur de l'article: ? / mxtoolbox
+
+Lien de l'article: https://mxtoolbox.com/dmarc/details/what-is-a-dmarc-record
