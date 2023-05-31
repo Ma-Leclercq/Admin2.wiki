@@ -13,6 +13,7 @@
 ## Configuration
 
 - [Configuration mail](https://github.com/Ma-Leclercq/Admin2/wiki/Configuration-du-mail)
+- [Configuration web](https://github.com/Ma-Leclercq/Admin2/wiki/Configuration-web)
 
 ## Sécurité 
 
