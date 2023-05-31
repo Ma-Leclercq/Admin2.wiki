@@ -1,3 +1,45 @@
+
+# Identification des risques
+
+Une fois déployé, notre service mail peut être sujet à plusieurs attaques, dont celles ci : 
+
+* SPAM : Envoi de courriers non sollicités, ce qui ralentit les serveurs mails et engendre la saturation des boîtes mails.
+
+* (D)DoS : Denis of Services. Il se peut que notre serveur mail ne puisse répondre à un trop grosse quantité de mail. C'est de cette manière qu'on parvient à faire du DoS, en envoyant une quantitée suffisament grande de données pour que le serveur ne parvienne pas à suivre et plante.
+
+* Phishing : Il s'agit d'envoie de mail malvaillant visant à rediriger l'utilisateur sur un site afin de récupérer des informations personelles sur l'utilisateur
+
+* Spoofing : Ceci consiste à se faire passer pour quelqu'un d'autre en usurpant l'adresse email d'autres utilisateurs
+
+* Man in the middle : Cette attaque consiste à se positionner entre deux communications. L'attaquant récupere tous les paquets échangés et les usurpe afin de récolter toute les données que les deux personnes s'envoient sans se faire prendre. Il faslifie les paquets afin que les serveurs mail ne remarquent rien.
+
+# Contre mesure des risques identifiés ci dessus 
+
+Pour nous protéger des attaques citées auparavant, nous pouvons mettre en place différentes chose:
+
+* (D)DoS :
+
+Pour nous protéger contre les attaques DDoS, nous pouvons installer fail2ban afin de bloquer les utilisateurs après un nombre de tentatives ratés lors de la connection.
+
+* SPAM :
+
+Afin de nous protéger contre le spam, nous pouvons installer **[spamassassin](https://fr.wikipedia.org/wiki/SpamAssassin)**. Il s'agit d'une logiciel permettant de lutter contre le spam. Il est à installer et configurer sur notre machine.
+
+* Chiffrement :
+
+Afin d'éviter qu'une puisse comprendre le contenu d'un message si ce dernier est intercepté, il nous faut du chiffrement
+
+* SPF, DMARC et DKIM :
+
+Ce sont tous 3 des mécanismes afin d'éviter le spam. Ils possèdent tous des fonctionnalitées qui sont détailler dans la configuration ci dessous.
+
+* Open relay :
+
+Open relay est un serveur acceptant de répondre à tous les demandes d'envoi d'email, même ceux provenant d'en dehors du domaine. Ceci est problèmatique car il peut donc être générateur de spam, et par conséquent être blacklisté également.
+Nous devons le configurer afin que ce dernier ne soit pas Open relay
+
+# Mise en place de la sécurité
+
 Pour la sécurisation du service mail, nous avons du mettre en place plusieurs chose:
 
 - Chiffrement
@@ -236,21 +278,6 @@ Pour finir, nous changeons les permissions du fichier postfix :
 chmod -R 755 /etc/postfix
 ```
 
-9) Test
-
-Afin de tester notre configuration, nous pouvons utiliser des en-tête défini comme spam:
-
-* XJS*C4JDBQADN1.NSBN3*2IDNEN*GTUBE-STANDARD-ANTI-UBE-TEST-EMAIL*C.34X
-
-Résultat: 
-
-![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/70b5c8ed-23b6-42b8-8fd4-9d568a4143f8)
 
 
-
-## Test de MxToolBox
-
-Afin de vérifier la sécurité de notre service mail, nous avons utiliser MxToolBox.
-
-Voici le [résultat](https://mxtoolbox.com/SuperTool.aspx?action=mx%3ammes-1.ephec-ti.be&run=toolpage)
 
