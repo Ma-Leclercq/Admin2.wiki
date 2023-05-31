@@ -31,4 +31,4 @@
 
 ## Bibliographie
 
-[Bibliographie](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie)
+* [Bibliographie](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie)
