@@ -229,11 +229,11 @@ nano /etc/default/spamassassin
 Notre fichier spamassassin est disponible [ici](https://github.com/Ma-Leclercq/Admin2/blob/main/mail/spamassassin/spamassassin)
 
 
-Nous allons ensuite éditer le fichier **/etc/default/spamassassin** :
+Nous allons ensuite éditer le fichier **/etc/spamassassin/local.cf** :
 
 
 ```
-nano /etc/default/spamassassin
+nano /etc/spamassassin/local.cf
 ```
 
 
