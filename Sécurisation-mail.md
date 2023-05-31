@@ -15,6 +15,10 @@ Pour la configuration de SPF, c'est relativement facile. Nous avons simplement r
 
 ``` @       IN      TXT      "v=spf1 ip4:172.17.0.4 ip4:172.17.0.1 ip4:51.254.96.106 -all" ```
 
+-----
+
+Preuve de l'implémentation de SPF pour notre domaine : mmes-1.ephec-ti.be
+
 ![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/acae80a6-9a5c-4c84-ab5d-85fa7cc25f08)
 
 
@@ -45,6 +49,11 @@ Précise le pourcentage de filtrages des mails entrants
 ### rua 
 
 Il précise la personne à notifier en cas de problèmes avec un email non validé.
+
+
+-----
+
+Preuve de l'implémentation de DMARC pour notre domaine : mmes-1.ephec-ti.be
 
 ![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/f0a3461b-a006-4e93-9a4f-7c5e1bbf5533)
 
