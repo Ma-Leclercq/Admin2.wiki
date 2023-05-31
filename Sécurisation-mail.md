@@ -40,15 +40,6 @@ Nous devons le configurer afin que ce dernier ne soit pas Open relay
 
 # Mise en place de la sécurité
 
-Pour la sécurisation du service mail, nous avons du mettre en place plusieurs chose:
-
-- Chiffrement
-- SPF
-- DMARC
-- DKIM
-- spamassassin
-
-
 ## Chiffrement
 
 ## SPF
@@ -278,6 +269,11 @@ Pour finir, nous changeons les permissions du fichier postfix :
 chmod -R 755 /etc/postfix
 ```
 
+## Non Open Relay
+
+Nous voyons bien qu'avec l'outil [MXToolBox] que notre serveur mail n'est pas Open Relay :
+
+![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/3de7584d-776f-40ca-9ba7-6da0286ebeb2)
 
 
 
