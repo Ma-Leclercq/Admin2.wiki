@@ -13,6 +13,10 @@
 
 - [Configuration mail](https://github.com/Ma-Leclercq/Admin2/wiki/Configuration-du-mail)
 
+## Sécurité 
+
+- [Sécurité mail](https://github.com/Ma-Leclercq/Admin2/wiki/S%C3%A9curisation-mail)
+
 ## Bibliographie
 
 [Bibliographie](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie)
