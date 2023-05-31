@@ -187,6 +187,10 @@ non_smtpd_milters = inet:127.0.0.1:8891
 
 Nous redémarrons à présent le service postfix et opendkim, et nous pouvons constaté qu'opendkim est convenablement configuré:
 
+![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/ec302a48-9184-4077-9c8c-0c7898cc96c4)
+
+Comme on peut le voir, opendkim a bien signer le mail, ce qui confirme la configuration de DKIM
+
 ## Spamassassin
 
 Spamassassin est un logiciel ...
