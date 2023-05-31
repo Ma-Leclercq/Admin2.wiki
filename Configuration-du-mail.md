@@ -83,7 +83,7 @@ Nous nous rendons ensuite dans:
 
 -----
 
-Voici la configuration de notre service postfix.
+Voici la configuration de notre service postfix. Voici les sources utilisées pour la réalisation de ce service (postfix) : [1](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-1)
 
 ## Configuration de dovecot
 
@@ -154,10 +154,8 @@ Dans l'exemple ci dessous, nous avons utiliser l'application ThunderBird afin d'
 ![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/fe8d6efa-bda1-4f44-9ce4-95bf18f0b699)
 
 
-
-
 --------
-Nous avons réaliser l'implémentation du service postfix et dovecot à l'aide de ce [tuto](https://www.youtube.com/watch?v=kdcUfw5vJKY), en l'adaptant à notre nom de domaine et à nos configurations.
+Voici les sources utilisées pour la réalisation de ce service (dovecot) : [1](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-1)
 
 
 
