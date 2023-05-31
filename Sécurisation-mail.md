@@ -1,10 +1,10 @@
-
 Pour la sécurisation du service mail, nous avons du mettre en place plusieurs chose:
 
 - Chiffrement
 - SPF
 - DMARC
 - DKIM
+- spamassassin
 
 
 ## Chiffrement
@@ -154,5 +154,88 @@ non_smtpd_milters = inet:127.0.0.1:8891
 
 Nous redémarrons à présent le service postfix et opendkim, et nous pouvons constaté qu'opendkim est convenablement configuré:
 
+## Spamassassin
 
-s
+Spamassassin est un logiciel ...
+
+étapes de configuration de spamassassin: 
+
+1) Mise à jour du système
+
+```apt update && apt upgrade -y```
+
+2) Instalation de spamassassin
+
+```apt install spamassassin spamc -y```
+
+
+3) Test de spamassassin
+
+Avant d'aller plus loin, nous allons vérifier que spamassassin est correctement installé et que nous sommes capables de lancer le service.
+
+4) Créations d'une compte et d'un groupe spamassassin
+
+Nous passons à la création d'un group appeler __spamd__ et nous lui ajoutons l'utilisateur __spamd__ :
+
+
+```
+groupadd spamd	
+useradd -g spamd -s /usr/sbin/nologin -d /var/log/spamassassin -m spamd
+```
+
+5) Configuration de spamassassin
+
+```
+nano /etc/default/spamassassin
+``` 
+
+Notre fichier spamassassin est disponible [ici](https://github.com/Ma-Leclercq/Admin2/blob/main/mail/spamassassin/spamassassin)
+
+
+Nous allons ensuite éditer le fichier **/etc/default/spamassassin** :
+
+
+```
+nano /etc/default/spamassassin
+```
+
+
+Notre fichier spamassassin est disponible [ici](https://github.com/Ma-Leclercq/Admin2/blob/main/mail/spamassassin/local.cf)
+
+6) Intégration de spamassassin dans postfix
+
+Pour ce faire, nous devons éditer le fichier : **/etc/postfix/master.cf**
+
+
+```
+nano /etc/postfix/master.cf
+```
+
+Notre fichier master.cf est disponible [ici](fichier /etc/postfix/master.cf)
+
+7) Redémarrage des services 
+
+Afin de tester notre nouvelle configuration nouvelle crée, nous devons redémarrer nos services : 
+
+```
+systemctl restart spamassassin
+```
+
+et
+
+```
+service start postfix
+```
+
+8) Finition
+
+
+Pour finir, nous changeons les permissions du fichier postfix : 
+
+``` 
+chmod -R 755 /etc/postfix
+```
+
+
+
+
