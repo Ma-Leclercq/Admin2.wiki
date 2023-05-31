@@ -14,6 +14,7 @@
 - [Configuration DNS](https://github.com/Ma-Leclercq/Admin2/wiki/Configuration-DNS)
 - [Configuration web](https://github.com/Ma-Leclercq/Admin2/wiki/Configuration-web)
 - [Configuration mail](https://github.com/Ma-Leclercq/Admin2/wiki/Configuration-du-mail)
+- [Configuration service interne](https://github.com/Ma-Leclercq/Admin2/wiki/Service-interne)
 
 ## Sécurité 
 
