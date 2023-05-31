@@ -275,5 +275,11 @@ Nous voyons bien qu'avec l'outil [MXToolBox] que notre serveur mail n'est pas Op
 
 ![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/3de7584d-776f-40ca-9ba7-6da0286ebeb2)
 
+# Validation de la sécurité
+
+Grâce à [MXToolBox](https://mxtoolbox.com/), nous pouvons vérifier la sécurité de notre serveur mail. On peut retrouver le rapport [ici](https://mxtoolbox.com/SuperTool.aspx?action=mx%3ammes-1.ephec-ti.be&run=toolpage).
+
+Comme on peut le constater, notre service mail est bien protéger.
+
 
 
