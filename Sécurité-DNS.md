@@ -108,3 +108,10 @@ Et voilà DNSSEC est installé et la zone est dorénavant signée, maintenant il
 
 ```service named restart```
 
+# Validation
+
+Nous pouvons vérifier que notre DNSSEC a bien été mis en place grâce à la section [rrsig de MXToolBox](https://mxtoolbox.com/SuperTool.aspx?action=rrsig%3ammes-1.ephec-ti.be&run=networktools)
+
+![image](https://github.com/Ma-Leclercq/Admin2/assets/71380249/daea86db-9bc4-4109-8a0c-3e946f3e6311)
+
+[Source](https://dnsinstitute.com/documentation/dnssec-guide/ch04s03.html)
