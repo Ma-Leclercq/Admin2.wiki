@@ -110,7 +110,7 @@ Par la suite, nous devons nous rendre dans le dossier **/var/www/html** et y cr�
 
 Enfin, nous n'avons plus qu'à redémarrer le service 
 
-````service apache2 restart```
+```service apache2 restart```
 
 et aller ajouter le Resource Record du site dans le SOA Interne 
 
