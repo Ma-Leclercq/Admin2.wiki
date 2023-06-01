@@ -125,3 +125,23 @@ Date de consultation: 24 mai 2023
 Auteur de l'article: ? / mxtoolbox
 
 Lien de l'article: https://mxtoolbox.com/dmarc/details/what-is-a-dmarc-record
+
+### source 6: 
+
+Titre de l'article: Blacklistage SMTP
+
+Date de consultation: 1 juin 2023
+
+Auteur de l'article: Maxime CHARLÈS
+
+Lien de l'article: https://blog.provectio.fr/blacklistage-smtp-comment-se-sortir-dun-blacklistage-email/
+
+### source 7: 
+
+Titre de l'article: Filtre anti-spam SpamAssassin
+
+Date de consultation: 1 juin 2023
+
+Auteur de l'article: ? / Plesk 
+
+Lien de l'article: https://docs.plesk.com/fr-FR/obsidian/administrator-guide/mail/outils-antispam/filtre-antispam-spamassassin.59432/#:~:text=Pour%20identifier%20les%20spams%2C%20SpamAssassin,risque%20d'%C3%AAtre%20un%20spam.
