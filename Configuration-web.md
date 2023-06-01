@@ -9,5 +9,10 @@ Voici le [DockerFile](https://github.com/Ma-Leclercq/Admin2/blob/main/Web/Docker
 
 Le dockerfile copie les fichiers relatifs aux deux sites web puis installe les packets requis, puis lance l'hébergement des sites web. 
 
+# Configuration de la base de données:
+
+La base de données est hébergée sur un autre conteneur docker. Le site web dynamique se connecte à la base de données en PHP et affiche les informations contenues sur celle-ci. Voici le [DockerFile](https://github.com/Ma-Leclercq/Admin2/blob/main/Web/DB/Dockerfile)
+
+Le docker file défini un mot de passe root pour la base de données et copie le fichier de la base de données. 
 
 
