@@ -145,3 +145,57 @@ Date de consultation: 1 juin 2023
 Auteur de l'article: ? / Plesk 
 
 Lien de l'article: https://docs.plesk.com/fr-FR/obsidian/administrator-guide/mail/outils-antispam/filtre-antispam-spamassassin.59432/#:~:text=Pour%20identifier%20les%20spams%2C%20SpamAssassin,risque%20d'%C3%AAtre%20un%20spam.
+
+### Source DNS:
+
+### source 1:
+
+Titre de l'article: 3-attaques-dns-plus-communes-combattre
+
+Date de consultation: 1 juin 2023
+
+Auteur de l'article: Christophe Gérard 
+
+Lien de l'article: https://blog.nameshield.com/fr/2017/09/06/3-attaques-dns-plus-communes-combattre/
+
+### source 2:
+
+Titre de l'article: Signing Easy Start Explained
+
+Date de consultation: 1 juin 2023
+
+Auteur de l'article: ? / dnsinstitute
+
+Lien de l'article: https://dnsinstitute.com/documentation/dnssec-guide/ch04s03.html
+
+### source 3:
+
+Titre de l'article: What is DNS Filtering ?
+
+Date de consultation: 1 juin 2023
+
+Auteur de l'article: cloudflare
+
+Lien de l'article: https://www.cloudflare.com/fr-fr/learning/access-management/what-is-dns-filtering/
+
+### source 4:
+
+Titre de l'article: DNS : Déploiement et sécurisation
+
+Date de consultation: 1 juin 2023
+
+Auteur de l'article: ? 
+
+Lien de l'article: https://moodle.ephec.be/mod/book/view.php?id=335557&chapterid=76305
+
+### source 5:
+
+Titre de l'article: Usurpation de requêtes DNS par empoisonnement du cache
+
+Date de consultation: 1 juin 2023
+
+Auteur de l'article: Michael Raymond
+
+Lien de l'article: https://www.varonis.com/fr/blog/lempoisonnement-du-cache-dns
+
+
