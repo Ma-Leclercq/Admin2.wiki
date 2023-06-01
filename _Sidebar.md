@@ -20,7 +20,7 @@
 
 - [Analyse de sécurité du service DNS](https://github.com/Ma-Leclercq/Admin2/wiki/S%C3%A9curit%C3%A9-DNS)
 - [Analyse de sécurité du service Web](https://github.com/Ma-Leclercq/Admin2/wiki/S%C3%A9curit%C3%A9-Web)
-- [Analyse de sécurité du service Lail](https://github.com/Ma-Leclercq/Admin2/wiki/Analyse-de-s%C3%A9curisation-du-service-mail)
+- [Analyse de sécurité du service Mail](https://github.com/Ma-Leclercq/Admin2/wiki/Analyse-de-s%C3%A9curisation-du-service-mail)
 
 ## Vidéo
 
