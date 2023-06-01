@@ -1,25 +1,52 @@
+# Identification des biens à protéger
+Nous devons protéger plusieurs choses : 
+* Les employés
+* Le trafic DNS
+* Les serveurs
+* Les clients
+
 # Identification des risques
 
 Il existe plusieurs attaques possibles au niveau du DNS, voici quelques exemples : 
 
-* **Cache Poisoning** : Fait d'implémenter de fausses informations dans le DNS dans le but de rediriger les clients vers des machines frauduleuses.
-* **(D)DoS** : Denis of Services. Il se peut que notre serveur ne puisse répondre à un trop grosse quantité de mail. C'est de cette manière qu'on parvient à faire du DoS, en envoyant une quantité suffisamment grande de données pour que le serveur ne parvienne pas à suivre et plante.
+* **Cache Poisoning** : Fait d'implémenter de fausses informations dans le DNS dans le but de rediriger les clients vers des machines frauduleuses. ([4](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-4-1)) ([5](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-5-1))
+* **(D)DoS** : Denis of Services. Il se peut que notre serveur ne puisse répondre à un trop grosse quantité de mail. C'est de cette manière qu'on parvient à faire du DoS, en envoyant une quantité suffisamment grande de données pour que le serveur ne parvienne pas à suivre et plante. ([1](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-1-1)) ([4](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-4-1))
+* **ID Spoofing** : Fait de se faire passer pour le DNS pour le client et de rediriger celui-ci vers de faux sites afin de récupérer des informations ([4](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-4-1)) ([5](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-5-1))
+* **Tunneling DNS** : Permet d'établir des communications avec des machines à travers un firewall en se faisant passer pour du trafic DNS (celui-ci est sensé ne pas/pas beaucoup contenir de données) ([4](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-4-1))
 
 # Contre-mesures des risques identifiés
+Pour empêcher/diminuer les attaques susmentionnées il existe plusieurs moyens : 
 
-## Cache Poisoning
+## Cache Poisoning ([4](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-4-1)) ([5](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-5-1))
 
 * Signature des noms de domaine avec DNSSEC
 * Vider le cache du DNS régulièrement
 * Faire des Time to Live (TTL) moins long
 
-## (D)DoS
+## (D)DoS ([1](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-1-1)) ([4](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-4-1))
 
 * Utiliser DNSSEC et ses clés ZSK KSK pour signer les données
 * Réduire le temps des TTL pour que les requêtes restent moins longtemps dans le cache
 * Vérification des configurations DNS
 
-# Mise en place des contre-mesures
+## Tunneling DNS ([3](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-3-1)) ([4](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-4-1))
+
+* Renforcement de l'analyse du trafic DNS
+
+## ID Spoofing ([4](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-4-1)) ([5](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-5-1))
+
+* Mise en place de DNSSEC pour générer des ID aléatoirement compliqués
+
+# Tableau récapitulatif des risques
+
+Menace | Probabilité | Impact | Estimation du risque | Contre-mesure
+--- | ------------- | ---------- | -------------- | -------------
+Cache Poisoning | +++ | ++ | Important | vider le cache - DNSSEC - TTL moins long
+(D)DOS | +++ | +++ | Important | Configuration du firewall chez l'hébergeur / fail2ban sur le VPS
+ID Spoofing | ++ | ++ | Moyen | DNSSEC
+Tunneling DNS | + | ++ | Moyen | Analyzer le trafic DNS
+
+# Mise en place des contre-mesures ([2])(https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-2-1)
 
 Pour se défendre face à ces attaques nous avons décidé de mettre DNSSEC en place.
 
@@ -114,4 +141,8 @@ Nous pouvons vérifier que notre DNSSEC a bien été mis en place grâce à la s
 
 ![image](https://github.com/Ma-Leclercq/Admin2/assets/71380249/daea86db-9bc4-4109-8a0c-3e946f3e6311)
 
-[Source](https://dnsinstitute.com/documentation/dnssec-guide/ch04s03.html)
+Où bien encore, en utilisant [DNSSEC Analyzer](https://dnssec-analyzer.verisignlabs.com/mmes-1.ephec-ti.be)
+![image](https://github.com/Ma-Leclercq/Admin2/assets/71380249/ab28012b-6e44-40d9-81bb-3a72335bf6bb)
+
+
+Produit par Leclercq Mathieu
