@@ -7,11 +7,13 @@ Une fois déployé, notre service mail peut être sujet à plusieurs attaques, d
 
 * (D)DoS : Denis of Services. Il se peut que notre serveur mail ne puisse répondre à un trop grosse quantité de mail. C'est de cette manière qu'on parvient à faire du DoS, en envoyant une quantitée suffisament grande de données pour que le serveur ne parvienne pas à suivre et plante.
 
-* Phishing : Il s'agit d'envoie de mail malvaillant visant à rediriger l'utilisateur sur un site afin de récupérer des informations personelles sur l'utilisateur
+* Phishing : Il s'agit d'envoie de mail malvaillant visant à tromper les utilisateurs afin de récupérer des informations personelles sur lui. Ces informations peuvent être par exemple son nom d'utilisateur ou encore son mot de passe. Ces emails de pishing peuvent sembler de confiance provenant d'entreprise d'apparence légitime, diminuant de la sorte la viligeance des victimes pensant avoir affaire à un mail officiel. Un autre moyen de faire du pishing consiste en l'envoit de lien clickable malveillant ou encore de pièces jointes froduleuses.
 
-* Spoofing : Ceci consiste à se faire passer pour quelqu'un d'autre en usurpant l'adresse email d'autres utilisateurs
+* Spoofing : Ceci consiste à se faire passer pour quelqu'un d'autre en usurpant l'adresse email d'autres utilisateurs. Cette attaque peut mener à d'autres attaques, comme par exemple des attaques de phising en utilisant l'adresse email d'apparence innofensive.
 
 * Man in the middle : Cette attaque consiste à se positionner entre deux communications. L'attaquant récupere tous les paquets échangés et les usurpe afin de récolter toute les données que les deux personnes s'envoient sans se faire prendre. Il faslifie les paquets afin que les serveurs mail ne remarquent rien.
+
+* Attaque par brut force : Cette attaque consiste, à l'aide d'un logiciel, à tester tous les mots de passe possible pour une adresse email afin de parvenir à trouver le mot de passe correspondant à celui de l'adresse email. 
 
 # Contre mesure des risques identifiés ci dessus 
 
@@ -19,15 +21,15 @@ Pour nous protéger des attaques citées auparavant, nous pouvons mettre en plac
 
 * (D)DoS :
 
-Pour nous protéger contre les attaques DDoS, nous pouvons installer fail2ban afin de bloquer les utilisateurs après un nombre de tentatives ratés lors de la connection.
+Pour nous protéger contre les attaques DDoS, nous pouvons installer fail2ban afin de bloquer les utilisateurs après un nombre de tentatives ratés lors de la connection. Fail2ban banni l'adresse ip de l'utilisateur si le nombre de tentative autorisé est atteind, l'empêchant de fait de surcharger le trafic arrivant sur notre serveur.
 
 * SPAM :
 
-Afin de nous protéger contre le spam, nous pouvons installer **[spamassassin](https://fr.wikipedia.org/wiki/SpamAssassin)**. Il s'agit d'une logiciel permettant de lutter contre le spam. Il est à installer et configurer sur notre machine.
+Afin de nous protéger contre le spam, nous pouvons installer **[spamassassin](https://fr.wikipedia.org/wiki/SpamAssassin)**. Il s'agit d'une logiciel permettant de lutter contre le spam. Il est à installer et configurer sur notre machine. Spamassassin se base sur des tests sur le contenu et les objets de chaque mail. A la fin des tests, le mail obtient un certain nombre de point. Plus ce nombre est élevé, plus le mail à des chances d'être du spam
 
 * Chiffrement :
 
-Afin d'éviter qu'une puisse comprendre le contenu d'un message si ce dernier est intercepté, il nous faut du chiffrement
+Afin d'éviter qu'une puisse comprendre le contenu d'un message si ce dernier est intercepté, il nous faut du chiffrement. Nous pouvons ajouter, par exemple, un certificat TLS afin de chiffrer notre communication. D'autre méthodes sont également possibles, comme le fait de passer par du chiffrement avec S-MIME ou PGP.
 
 * SPF, DMARC et DKIM :
 
@@ -37,6 +39,25 @@ Ce sont tous 3 des mécanismes afin d'éviter le spam. Ils possèdent tous des f
 
 Open relay est un serveur acceptant de répondre à tous les demandes d'envoi d'email, même ceux provenant d'en dehors du domaine. Ceci est problèmatique car il peut donc être générateur de spam, et par conséquent être blacklisté également.
 Nous devons le configurer afin que ce dernier ne soit pas Open relay
+
+
+
+# Tableau récapitulatif des risques 
+
+--------
+
+Menace | Probabilité | Impact | Estimation du risque | Contre-mesure
+--- | ------------- | ---------- | -------------- | -------------
+SPAM | +++ | ++ | élevé | spam assassin / DKIM / DMARC / SPF 
+DOS | ++ | +++ | élevé | Configuration du firewall chez l'hébergeur / fail2ban sur le VPS
+Man in the middle | + | ++ | élevé | chiffrement des données
+
+
+- Pour ce qui est de la menace du SPAM, il est essentiel que notre serveur mail ne soit pas générateur de spam. Si cette possibilitée se produisait, notre serveur mail devrait sans trop de doute être blacklisté rendant l'envoie de mail impossible, car bloqué. Les emails envoyés de notre domaine peuvent aussi être notifié en tant que spam, posant probème quand à la pleine utilisation de notre service.
+- Niveau DoS, il est nécessaire que notre serveur mail soit disponible, afin de pouvoir l'utiliser tout simplement. La mise en place de mesure de sécuritée pour le protéger est donc plus que primordiale.
+- Afin d'empêcher l'intrusion d'individu lors de la communication entre deux utilisateurs de notre serveur mail, il est nécessaire que les communications soient chiffrés, rendant leurs interpretations beaucoup plus compliquées.
+
+
 
 # Mise en place de la sécurité
 
@@ -209,7 +230,7 @@ Comme on peut le voir, opendkim a bien signer le mail, ce qui confirme la config
 
 ## Spamassassin
 
-Spamassassin est un logiciel ...
+Il s'agit d'une logiciel permettant de lutter contre le spam. Il est à installer et configurer sur notre machine. Spamassassin se base sur des tests sur le contenu et les objets de chaque mail. A la fin des tests, le mail obtient un certain nombre de point. Plus ce nombre est élevé, plus le mail à des chances d'être du spam
 
 étapes de configuration de spamassassin: 
 
@@ -326,5 +347,16 @@ Grâce à [MXToolBox](https://mxtoolbox.com/), nous pouvons vérifier la sécuri
 
 Comme on peut le constater, notre service mail est bien protéger.
 
+
+## Au long terme
+
+
+Pour assurer la disponibilitée et l'efficacité de notre service dans le temps, nous devons :
+
+- Bien mettre à jour nos version de logiciels, serveurs mail ainsi que notre système d'exploitation. En effet, beaucoup de mise à jour corrigent les vulnérabilitées connues, rajoutant une couche de sécuritée.
+- Surveillé les logs. Ils possèdent l'activitée de notre service mail. Les consultés permet donc de se rendre compte des éventuels problèmes, et nous permettera des les résoudre rapidement.
+- Nous devons également s'assurer d'effectuer régulierement des sauvergardes en cas de soucis. En effet, le fait d'avoir des points de restore récent permet de rétablir le service après une attaque ou une défaillance matérielle.
+- Aller régulierement consulter les services d'analyse, tel que MXToolBox afin de prendre de manière récurente connaissance des faiblesses potentielles de notre service mail.
+- Mettre à jour les certificats TLS
 
 
