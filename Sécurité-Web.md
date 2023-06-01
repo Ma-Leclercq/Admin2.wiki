@@ -63,6 +63,6 @@ Afin de sécuriser les manipulations que le serveur web peut faire sur la base d
 
 # Sources : 
 
-https://www.vincentliefooghe.net/content/activer-un-accès-https-sur-apache
-https://www.oracle.com/fr/security/defacement-attaque-site.html
-https://en.wikipedia.org/wiki/SQL_injection
+* https://www.vincentliefooghe.net/content/activer-un-accès-https-sur-apache
+* https://www.oracle.com/fr/security/defacement-attaque-site.html
+* https://en.wikipedia.org/wiki/SQL_injection
