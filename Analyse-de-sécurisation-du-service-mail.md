@@ -3,7 +3,7 @@
 
 Une fois déployé, notre service mail peut être sujet à plusieurs attaques, dont celles ci : 
 
-* SPAM : Envoi de courriers non sollicités, ce qui ralentit les serveurs mails et engendre la saturation des boîtes mails.
+* SPAM : Envoi de courriers non sollicités, ce qui ralentit les serveurs mails et engendre la saturation des boîtes mails. Il peut aussi être source de phising.
 
 * (D)DoS : Denis of Services. Il se peut que notre serveur mail ne puisse répondre à un trop grosse quantité de mail. C'est de cette manière qu'on parvient à faire du DoS, en envoyant une quantitée suffisament grande de données pour que le serveur ne parvienne pas à suivre et plante.
 
