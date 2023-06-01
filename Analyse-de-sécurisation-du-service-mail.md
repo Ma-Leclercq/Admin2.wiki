@@ -25,7 +25,7 @@ Pour nous protéger contre les attaques DDoS, nous pouvons installer fail2ban af
 
 * SPAM :
 
-Afin de nous protéger contre le spam, nous pouvons installer **[spamassassin](https://fr.wikipedia.org/wiki/SpamAssassin)**. Il s'agit d'une logiciel permettant de lutter contre le spam. Il est à installer et configurer sur notre machine. Spamassassin se base sur des tests sur le contenu et les objets de chaque mail. A la fin des tests, le mail obtient un certain nombre de point. Plus ce nombre est élevé, plus le mail à des chances d'être du spam
+Afin de nous protéger contre le spam, nous pouvons installer **[spamassassin](https://fr.wikipedia.org/wiki/SpamAssassin)**. Il s'agit d'une logiciel permettant de lutter contre le spam. Il est à installer et configurer sur notre machine. Spamassassin se base sur des tests sur le contenu et les objets de chaque mail. A la fin des tests, le mail obtient un certain nombre de point. Plus ce nombre est élevé, plus le mail à des chances d'être du spam ([7](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-7)).
 
 * Chiffrement :
 
@@ -53,7 +53,7 @@ DOS | ++ | +++ | élevé | Configuration du firewall chez l'hébergeur / fail2ba
 Man in the middle | + | ++ | élevé | chiffrement des données
 
 
-- Pour ce qui est de la menace du SPAM, il est essentiel que notre serveur mail ne soit pas générateur de spam. Si cette possibilitée se produisait, notre serveur mail devrait sans trop de doute être blacklisté rendant l'envoie de mail impossible, car bloqué. Les emails envoyés de notre domaine peuvent aussi être notifié en tant que spam, posant probème quand à la pleine utilisation de notre service.
+- Pour ce qui est de la menace du SPAM, il est essentiel que notre serveur mail ne soit pas générateur de spam. Si cette possibilitée se produisait, notre serveur mail devrait sans trop de doute être blacklisté rendant l'envoie de mail impossible, car bloqué. Les emails envoyés de notre domaine peuvent aussi être notifié en tant que spam, posant probème quand à la pleine utilisation de notre service ([6](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-6)).
 - Niveau DoS, il est nécessaire que notre serveur mail soit disponible, afin de pouvoir l'utiliser tout simplement. La mise en place de mesure de sécuritée pour le protéger est donc plus que primordiale.
 - Afin d'empêcher l'intrusion d'individu lors de la communication entre deux utilisateurs de notre serveur mail, il est nécessaire que les communications soient chiffrés, rendant leurs interpretations beaucoup plus compliquées.
 
