@@ -15,6 +15,15 @@ Une fois déployé, notre service mail peut être sujet à plusieurs attaques, d
 
 * Attaque par brut force : cette attaque consiste, à l'aide d'un logiciel, à tester tous les mots de passe possible pour une adresse email afin de parvenir à trouver le mot de passe correspondant à celui de l'adresse email. 
 
+# Identification des biens à protéger
+
+Nous devons protéger les éléments suivants: 
+
+- Le service de mail en lui même
+- Les comptes des utilisateurs 
+- Les mails des utilisateurs dans leurs boites mails
+- La confidentialité du contenu des mails
+
 # Contre-mesure des risques identifiés ci-dessus
 
 Pour nous protéger des attaques citées auparavant, nous pouvons mettre en place différentes chose:
