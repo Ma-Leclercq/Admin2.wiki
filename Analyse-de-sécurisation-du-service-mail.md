@@ -3,25 +3,25 @@
 
 Une fois déployé, notre service mail peut être sujet à plusieurs attaques, dont celles ci : 
 
-* SPAM : Envoi de courriers non sollicités, ce qui ralentit les serveurs mails et engendre la saturation des boîtes mails. Il peut aussi être source de phising.
+* SPAM : Envoi de courriers non sollicités, ce qui ralentit les serveurs mails et engendre la saturation des boîtes mails. Il peut aussi être source de phishing.
 
-* (D)DoS : Denis of Services. Il se peut que notre serveur mail ne puisse répondre à un trop grosse quantité de mail. C'est de cette manière qu'on parvient à faire du DoS, en envoyant une quantitée suffisament grande de données pour que le serveur ne parvienne pas à suivre et plante.
+* (D)DoS : Denis of Services. Il se peut que notre serveur mail ne puisse répondre à une trop grosse quantité de mail. C'est de cette manière qu'on parvient à faire du Dos, en envoyant une quantité suffisamment grande de données pour que le serveur ne parvienne pas à suivre et plante.
 
-* Phishing : Il s'agit d'envoie de mail malvaillant visant à tromper les utilisateurs afin de récupérer des informations personelles sur lui. Ces informations peuvent être par exemple son nom d'utilisateur ou encore son mot de passe. Ces emails de pishing peuvent sembler de confiance provenant d'entreprise d'apparence légitime, diminuant de la sorte la viligeance des victimes pensant avoir affaire à un mail officiel. Un autre moyen de faire du pishing consiste en l'envoit de lien clickable malveillant ou encore de pièces jointes froduleuses.
+* Phishing : Il s'agit d'envoi de mail malveillant visant à tromper les utilisateurs afin de récupérer des informations personnelles sur lui. Ces informations peuvent être par exemple son nom d'utilisateur ou encore son mot de passe. Ces emails de phishing peuvent sembler de confiance provenant d'entreprise d'apparence légitime, diminuant de la sorte la vigilance des victimes pensant avoir affaire à un mail officiel. Un autre moyen de faire du phishing consiste en l'envoi de lien cliquable malveillant ou encore de pièces jointes frauduleuses.
 
-* Spoofing : Ceci consiste à se faire passer pour quelqu'un d'autre en usurpant l'adresse email d'autres utilisateurs. Cette attaque peut mener à d'autres attaques, comme par exemple des attaques de phising en utilisant l'adresse email d'apparence innofensive.
+* Spoofing : ceci consiste à se faire passer pour quelqu'un d'autre en usurpant l'adresse email d'autres utilisateurs. Cette attaque peut mener à d'autres attaques, comme par exemple des attaques de phishing en utilisant l'adresse email d'apparence inoffensive.
 
-* Man in the middle : Cette attaque consiste à se positionner entre deux communications. L'attaquant récupere tous les paquets échangés et les usurpe afin de récolter toute les données que les deux personnes s'envoient sans se faire prendre. Il faslifie les paquets afin que les serveurs mail ne remarquent rien.
+* Man in the middle : cette attaque consiste à se positionner entre deux communications. L'attaquant récupère tous les paquets échangés et les usurpe afin de récolter toutes les données que les deux personnes s'envoient sans se faire prendre. Il falsifie les paquets afin que les serveurs mail ne remarquent rien.
 
-* Attaque par brut force : Cette attaque consiste, à l'aide d'un logiciel, à tester tous les mots de passe possible pour une adresse email afin de parvenir à trouver le mot de passe correspondant à celui de l'adresse email. 
+* Attaque par brut force : cette attaque consiste, à l'aide d'un logiciel, à tester tous les mots de passe possible pour une adresse email afin de parvenir à trouver le mot de passe correspondant à celui de l'adresse email. 
 
-# Contre mesure des risques identifiés ci dessus 
+# Contre-mesure des risques identifiés ci-dessus
 
 Pour nous protéger des attaques citées auparavant, nous pouvons mettre en place différentes chose:
 
 * (D)DoS :
 
-Pour nous protéger contre les attaques DDoS, nous pouvons installer fail2ban afin de bloquer les utilisateurs après un nombre de tentatives ratés lors de la connection. Fail2ban banni l'adresse ip de l'utilisateur si le nombre de tentative autorisé est atteind, l'empêchant de fait de surcharger le trafic arrivant sur notre serveur.
+Pour nous protéger contre les attaques DDoS, nous pouvons installer fail2ban afin de bloquer les utilisateurs après un nombre de tentatives ratés lors de la connexion. Fail2ban banni l'adresse ip de l'utilisateur si le nombre de tentatives autorisées est atteint, l'empêchant le fait de surcharger le trafic arrivant sur notre serveur.
 
 * SPAM :
 
