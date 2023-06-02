@@ -1,3 +1,5 @@
+
+
 # Identification des risques
 
 * Injection SQL
@@ -6,6 +8,21 @@
 * DDOS
 * Defacing
 * Man in the middle
+
+# Identification des biens à protéger
+
+
+# Tableau récapitulatif des risques
+
+|Menace|Probabilité|Impact|Estimation du risque|Contre-mesure|
+|-|-|-|-|-|
+|Injection SQL|++|+++|+++|WAF, vérification données, limiter droits|
+|Attaques XSS|+++|++|+++|WAF, vérification données, limiter droits|
+|Un mauvais contrôle d'accès|++|++|++|moindre privilège, authentification solide, restreindre l'accès aux ressources|
+|DDOS|+++|+++|+++|parefeu, mitigation DDOS, reverse proxy|
+|Defacing|+|++|+|mise à jour, backup, authentification solide|
+|Man in the middle|+|+++|++|HTTPS|
+
 
 # Contre mesures pour les menaces définies ci-dessus 
 
