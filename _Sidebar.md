@@ -27,7 +27,7 @@
 - [Vidéo DNS](https://github.com/Ma-Leclercq/Admin2/wiki/Vid%C3%A9o-DNS)
 - [Vidéo Web](https://github.com/Ma-Leclercq/Admin2/wiki/Vid%C3%A9o-Web)
 - [Vidéo Mail](https://github.com/Ma-Leclercq/Admin2/wiki/Vid%C3%A9o-Mail)
-- [Vidéo Service Interne](https://github.com/Ma-Leclercq/Admin2/wiki/Vid%C3%A9o-Intranet)
+- [Vidéo Services Internes](https://github.com/Ma-Leclercq/Admin2/wiki/Vid%C3%A9o-Intranet)
 
 ## Bibliographie
 
