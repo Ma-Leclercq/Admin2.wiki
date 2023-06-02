@@ -31,6 +31,8 @@
 
 * ## Injection SQL : 
 
+L'injection SQL consiste à insérer des instructions SQL malveillantes dans des champs de saisie ou des paramètres d'une requête, dans le but de manipuler ou de compromettre la base de données.
+
 Pour se protéger des injections SQL, il y a plusieurs solutions : 
 * Il faut vérifier les données entrées par l'utilisateur dans un formulaire
 * Limiter les utilisateurs et leurs droits
@@ -38,9 +40,13 @@ Pour se protéger des injections SQL, il y a plusieurs solutions :
 
 * ## Attaques XSS : 
 
+Une attaque XSS consiste à insérer du code malveillant, généralement du code JavaScript, dans des champs de saisie ou des zones de texte accessibles aux utilisateurs.
+
 Les attaques XSS étant des attaques similaires aux injections SQL, les contre mesures appliquées pour se prémunir des injections SQL protègent aussi des attaques XSS
 
 * ## Un mauvais contrôle d'accès : 
+
+Un mauvais contrôle d'accès est une faille de sécurité dans un système ou une application qui permet à un utilisateur non autorisé d'accéder à des ressources ou à des fonctionnalités qui lui sont normalement restreintes. Cela peut se produire lorsque les mécanismes de contrôle d'accès, tels que les permissions, les rôles ou les niveaux d'accès sont mal implémentés ou mal configurés.
 
 Pour protéger une infrastructure web, il faut avoir un bon contrôle d'accès. Pour ce faire, il y a plusieurs principes à respecter : 
 * Appliquer le principe de moindre privilège
@@ -48,6 +54,8 @@ Pour protéger une infrastructure web, il faut avoir un bon contrôle d'accès. 
 * Restreindre l'accès aux ressources sensibles (Trusted zone)
 
 * ## DDOS : 
+
+DDOS est une attaque informatique visant à perturber le fonctionnement normal d'un réseau, d'un service en ligne ou d'un site web en submergeant ses ressources avec un trafic excessif.
 
 Une attaque DDOS peut affecter un site web en le rendant indisponible ou en ralentissant ses performances. 
 Pour se protéger des attaques DDOS les mesures suivantes peuvent être mise en place : 
@@ -57,14 +65,14 @@ Pour se protéger des attaques DDOS les mesures suivantes peuvent être mise en 
 
 * ## Defacing : 
 
-Le defacing consiste en la modification du contenu d'un site web. Il n'y a pas de solution dédiée à se prémunir du defacing mais des bonnes pratiques permette de s'en protéger. 
+Le defacing est une forme de cyberattaque qui consiste à altérer le contenu d'un site web sans autorisation. Cela se produit généralement lorsque des individus malveillants parviennent à pénétrer dans le système d'administration du site ou à exploiter des vulnérabilités de sécurité. Il n'y a pas de solution dédiée à se prémunir du defacing mais des bonnes pratiques permettent de s'en protéger. 
 
 * Mises à jour régulières du site web
 * Garder des backups du site web
 * Un système d'authentification solide 
 
 * ## Man in the middle : 
-
+Man in the middle est une technique utilisée par des acteurs malveillants pour intercepter et altérer les communications entre un utilisateur et un site web auquel il tente d'accéder.
 Une attaque Man in the middle peut se produire lorsque un attaquant intercepte les échanges web en se plaçant entre le client et le serveur. Pour se protéger de cette attaque, on peut mettre en place un chiffrement des données, par exemple via HTTPS.
 
 # Contre mesures mises en en place 
