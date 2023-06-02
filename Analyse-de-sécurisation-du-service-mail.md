@@ -380,5 +380,6 @@ Pour assurer la disponibilité et l'efficacité de notre service dans le temps, 
 - Nous devons également s'assurer d'effectuer régulièrement des sauvegardes en cas de soucis. En effet, le fait d'avoir des points de restore récent permet de rétablir le service après une attaque ou une défaillance matérielle.
 - Aller régulièrement consulter les services d'analyse, tel que MXToolBox afin de prendre, de manière récurrente, connaissance des faiblesses potentielles de notre service mail.
 - Mettre à jour les certificats TLS
+---------
 
-
+Analyse réalisée par Logan Carlier
