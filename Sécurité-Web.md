@@ -11,6 +11,9 @@
 
 # Identification des biens à protéger
 
+* La disponibilité des sites web
+* Les informations de la base de données
+* La connexion avec les utilisateurs
 
 # Tableau récapitulatif des risques
 
