@@ -1,4 +1,6 @@
-# Besoin Techniques
+Leclercq Mathieu
+
+# Besoins Techniques
 Mr Cooper aimerait : 
 * Que l'entreprise fournisse une adresse mail à tous ses employés au format "nom.prenom@woodytoys.be"
 * Disposer de 2 adresse mails génériques contact@woodytoys.be, redirigée chez la secrétaire et b2b@woodytoys.be, redirigée sur les commerciaux
