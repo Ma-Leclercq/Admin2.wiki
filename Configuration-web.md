@@ -41,7 +41,9 @@ Il existe 3 utilisateurs pour notre base de données:
 
 - l'utilisateur __root__: Ce dernier est nécessaire lors de la création de la base de données et possède les permissions
 
-- l'utilsateur __woody_admin__ : Il s'agit de l'utilisateur qu'utilise le site web afin de se connecter à la base de données pour récupérer les informations qu'elle contient.
+- l'utilsateur __woody_admin__ : il s'agit de l'utilisateur admin
+
+- l'utilisateur web : Il s'agit de l'utilisateur qu'utilise le site web afin de se connecter à la base de données pour récupérer les informations qu'elle contient.
 
 Pour ces deux sites, ils doivent se trouver dans la **DMZ**. La DMZ est une zone de notre domaine accessible depuis internet. Vu que cette zone peut être corrompue (vu qu'accessible par tous le monde), les services accessibles depuis 
 l'extérieur s'y trouver, afin de ne pas risquer d'endommager tous le réseau interne. 
