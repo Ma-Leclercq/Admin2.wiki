@@ -13,7 +13,7 @@ Pour ce faire, il nous faudra donc un serveur SMTP pour l'envoi des messages et 
 ## SMTP (Simple Mail Transfer Protocol)
 
 ### SendMail 
-SendLail est très flexible supportant un large éventail de moyens de transfert de mail. Cependant, ses plus gros défauts sont sa lenteur, sa complexité et sa capacité à gérer les erreurs difficiles.
+SendMail est très flexible supportant un large éventail de moyens de transfert de mail. Cependant, ses plus gros défauts sont sa lenteur, sa complexité et sa capacité à gérer les erreurs difficiles.
 
 * Fiabilité sur l'envoi de mail
 * Peu de bande passante requise
