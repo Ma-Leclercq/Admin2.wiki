@@ -32,10 +32,10 @@ proposons sur notre site.
 Le site web publique statique est un simple site sans connexion à la base de données. Ce dernier ne permet que de présenter le site, mais ne propose pas de vente. Il n'est donc pas dynamique car pas besoin de base de données pour son
 exécution.
 
-Notre base de données se trouve dans la **Trusted Zone** ; il s'agit d'une zone super protéger dans notre réseau interne. Seul notre site web dynamique peut avoir accès à la base de données, afin de la protéger au maximum.
-Nous l'avons déployé dans un autre conteneur docker. C'est sur celle ci que nous avons défini la configuration de cette dernière. Nous définissons son mot de passe dans le Dockerfile lié à ce dernier. 
+Notre base de données se trouve dans la **Trusted Zone**, il s'agit d'une zone super protéger dans notre réseau interne. Seul notre site web dynamique peut avoir accès à la base de données, afin de la protéger au maximum.
+Nous l'avons déployé dans un autre conteneur docker. Nous définissons le mot de passe de connexion à la base de données admin dans le Dockerfile lié au conteneur. 
 
-Nous pouvons retrouver sa configuration [ici](https://github.com/Ma-Leclercq/Admin2/blob/main/Web/DB/Dockerfile)
+Nous pouvons retrouver le Dockerfile [ici](https://github.com/Ma-Leclercq/Admin2/blob/main/Web/DB/Dockerfile)
 
 Il existe 3 utilisateurs pour notre base de données:
 
@@ -43,18 +43,15 @@ Il existe 3 utilisateurs pour notre base de données:
 
 - l'utilsateur __woody_admin__ : il s'agit de l'utilisateur admin
 
-- l'utilisateur web : Il s'agit de l'utilisateur qu'utilise le site web afin de se connecter à la base de données pour récupérer les informations qu'elle contient.
+- l'utilisateur __web__ : Il s'agit de l'utilisateur qu'utilise le site web afin de se connecter à la base de données pour récupérer les informations qu'elle contient.
 
-Pour ces deux sites, ils doivent se trouver dans la **DMZ**. La DMZ est une zone de notre domaine accessible depuis internet. Vu que cette zone peut être corrompue (vu qu'accessible par tous le monde), les services accessibles depuis 
-l'extérieur s'y trouver, afin de ne pas risquer d'endommager tous le réseau interne. 
+Les deux sites publiques doivent se trouver dans la **DMZ**. La DMZ est une zone de notre domaine accessible depuis internet. Vu que cette zone peut être corrompue (vu qu'accessible par tous le monde), seuls les services accessibles depuis l'extérieur doivent s'y trouver, afin de ne pas risquer d'endommager tout le réseau interne. 
 
-Nous avons par conséquent renseigner ces 2 sites dans notre SOA externe, afin de permettre la résolution de noms et permettre aux clients de pouvoir y accéder.
+Nous avons renseigner ces 2 sites dans notre SOA externe, afin de permettre la résolution de noms et permettre aux clients de pouvoir y accéder.
 
-Pour finir, notre troisième site est le site interne statique. Ce dernier ne doit être accessible que depuis l'intérieur de notre réseau. Il s'agit de notre site statique qui ne doit pas être accessible depuis l'extérieur, et réserver 
-que pour les utilisateurs de notre domaine.
+Pour finir, notre troisième site est le site interne statique. Ce dernier ne doit être accessible que depuis l'intérieur de notre réseau. Il s'agit de l'intranet réserver aux utilisateurs de notre domaine.
 
-Afin de le rendre accessible que pour les utilisateurs à notre réseau interne, seul notre SOA interne connait l'adresse IP de notre site web, permettant ainsi sa résolution de nom. Le SOA externe ne connait pas le site web, ne 
-permattant pas aux utilisateurs extérieurs de le joindre.
+Afin de le rendre accessible que pour les utilisateurs à notre réseau interne, seul notre SOA interne connait l'adresse IP de ce site web, permettant ainsi sa résolution de nom. Le SOA externe ne connait pas le site web, ne permettant pas aux utilisateurs extérieurs de le joindre.
 
 
 ## Configuration:
@@ -69,10 +66,9 @@ Vous pouvez retrouver les Dockerfile de configurations ici :
 - [Dockerfile du serveur web interne](https://github.com/Ma-Leclercq/Admin2/blob/main/intranet/WEB/Dockerfile)
 
 
-Lors de la création du contener docker, nous allons placer les contenus des sites dans le conteneur, au niveau des fichiers de configurations d'apache. Ainsi, nous déployons les sites lors de la création des conteneurs, en copiant 
-tous les fichiers relatif à apache nécessaires à ce moment la.
+Lors de la création du contener docker, nous allons placer les contenus des sites dans le conteneur, au niveau des fichiers de configurations d'apache. Ainsi, nous déployons les sites lors de la création des conteneurs, en copiant tous les fichiers de contenus des sites et en indiquant à apache ou les trouver.
 
-Vous pouvez retrouver les fichiers de configurations ici :
+Vous pouvez retrouver les fichiers de contenu des sites ici :
 
 - [serveur web dynamique](https://github.com/Ma-Leclercq/Admin2/tree/main/Web/b2b)
 - [serveur web static](https://github.com/Ma-Leclercq/Admin2/tree/main/Web/www)
