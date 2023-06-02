@@ -146,6 +146,17 @@ Auteur de l'article: ? / Plesk
 
 Lien de l'article: https://docs.plesk.com/fr-FR/obsidian/administrator-guide/mail/outils-antispam/filtre-antispam-spamassassin.59432/#:~:text=Pour%20identifier%20les%20spams%2C%20SpamAssassin,risque%20d'%C3%AAtre%20un%20spam.
 
+### source 8: 
+
+Titre de l'article: Comment utiliser OpenSSL pour vérifier une connexion SSL/TLS
+
+Date de consultation: 6 juin 2023
+
+Auteur de l'article: ? / malekal
+
+Lien de l'article: https://www.malekal.com/comment-utiliser-openssl-pour-verifier-une-connexion-ssl-tls/
+
+
 ### Source DNS:
 
 ### source 1:
