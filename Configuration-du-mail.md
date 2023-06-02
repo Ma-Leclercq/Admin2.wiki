@@ -160,5 +160,6 @@ Dans l'exemple ci-dessous, nous avons utilisé l'application ThunderBird afin d'
 --------
 Voici les sources utilisées pour la réalisation de ce service (dovecot) : [1](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-1)
 
+Analyse réalisée par Logan Carlier
 
 
