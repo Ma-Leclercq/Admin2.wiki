@@ -16,7 +16,7 @@ docker build -t mail .
 
 Cette dernière crée une image docker dans le répertoire dans lequel nous sommes (à l'aide du ., précisant que nous voulons créer l'image docker sur base du Dockerfile présent dans le répertoire dans lequel nous nous trouvons).
 
-L'option -t précise le nom que nous voulons donner à notre image docker, dans ce cas-ci, mail
+L'option -t précise le nom que nous voulons donner à notre image docker, dans ce cas-ci, mail.
 
 3) Lancer notre image docker dans un container docker : 
 
