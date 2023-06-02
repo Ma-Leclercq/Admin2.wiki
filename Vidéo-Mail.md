@@ -1,1 +1,1 @@
-Vidéo Mail
+Voici [ici](https://www.youtube.com/watch?v=TBgLQ9Pe8mU) la vidéo portant sur le service mail.
