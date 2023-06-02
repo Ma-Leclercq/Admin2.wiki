@@ -70,15 +70,6 @@ Man in the middle | + | ++ | élevé | chiffrement des données
 
 # Mise en place de la sécurité
 
-## Chiffrement
-
-Pour le chiffrement, nous avons utiliser **certbot** afin d'obtenir un certificat, et de l'utiliser lors des échanges afin de chiffrer les échanges mails.
-
-Nous pouvons voir qu'ils sont bien chiffrer à l'aide de cette image:
-
-![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/24f336e5-b8ad-485b-97b6-02913ac980c4)
-
-[source](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-1)
 
 ## SPF
 
@@ -236,6 +227,27 @@ Nous redémarrons à présent le service postfix et opendkim, et nous pouvons co
 Comme on peut le voir, opendkim a bien signer le mail, ce qui confirme la configuration de DKIM
 
 [source](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-2)
+
+## Chiffrement
+
+Pour le chiffrement, nous avons utiliser **certbot** afin d'obtenir un certificat, et de l'utiliser lors des échanges afin de chiffrer les échanges mails.
+
+Nous pouvons aller vérifier STMPS avec la commande suivante ([8](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-8)):
+
+```
+openssl s_client -starttls smtp -connect mail.mmes-1.ephec-ti.be:25
+```
+
+Résultat:
+
+![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/ad6b146d-517d-4828-b798-ff65317e7306)
+
+Et quand nous envoyons un mail à un serveur mail (dans cet exemple gmail), nous pouvons voir que notre mail est bien chiffré:
+
+![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/24f336e5-b8ad-485b-97b6-02913ac980c4)
+
+[source](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-1)
+
 
 ## Spamassassin
 
