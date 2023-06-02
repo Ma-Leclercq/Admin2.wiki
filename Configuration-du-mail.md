@@ -1,3 +1,10 @@
+Auteur : **Carlier Logan**
+
+
+Classe : **2TM-MES-1**
+
+
+
 # Configuration du mail: 
 
 Afin d'initialiser notre serveur mail, nous avons créé un Dockerfile sur base d'une image debian, à laquelle nous avons demandé d'installer postfix.
