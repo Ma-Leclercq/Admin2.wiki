@@ -3,7 +3,7 @@ Leclercq Mathieu
 # Besoins Techniques
 Mr Cooper aimerait : 
 * Que l'entreprise fournisse une adresse mail à tous ses employés au format "nom.prenom@woodytoys.be"
-* Disposer de 2 adresse mails génériques contact@woodytoys.be, redirigée chez la secrétaire et b2b@woodytoys.be, redirigée sur les commerciaux
+* Disposer de 2 adresses mails génériques contact@woodytoys.be, redirigée chez la secrétaire et b2b@woodytoys.be, redirigée sur les commerciaux
 * Que les employés puissent envoyer et consulter leurs mails à l'aide d'un client mail classique de type lourd et qu'ils puissent aussi le faire à distance
 
 Pour ce faire, il nous faudra donc un serveur SMTP pour l'envoi des messages et un serveur POP3/IMAP pour les récupérer et les lire
