@@ -1,1 +1,1 @@
-Vidéo DNS
+Voici [ici](https://www.youtube.com/watch?v=bo1-EkxfEck) la vidéo sur le service DNS.
