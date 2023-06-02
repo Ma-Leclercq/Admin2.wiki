@@ -89,3 +89,5 @@ Pour ce faire nous avons suivis les étapes suivantes :
 
 Afin de sécuriser les manipulations que le serveur web peut faire sur la base de données, les droits du serveur web sur la base de données sont limités. En effet, la connexion à la base de données se fait via un user dont les droits lui permettent juste de lire les données. De plus la connexion à la base de données via ce user n'est possible que depuis l'ip du serveur web. La base de données n'est donc accessible que par le serveur web.
 
+
+Louis Guiot
