@@ -1,6 +1,6 @@
 # Configuration du web: 
 
-Nous avons trois sites à déployer, un site de vente en ligne réservé aux revendeurs (www.b2b.mmes-1.ephec-ti.be), un site web public présentant ses produits (www.mmes-1.ephec-ti.be) et un site de gestion interne (www.intranet.woodytoys.be).
+Nous avons trois sites à déployer, un site de vente en ligne réservé aux revendeurs (b2b.mmes-1.ephec-ti.be), un site web public présentant ses produits (www.mmes-1.ephec-ti.be) et un site de gestion interne (www.intranet.woodytoys.be).
 On a donc un site web interne statique, un site web publique statique et un site web publique dynamique. On a donc besoin d'un serveur web interne et d'un serveur web publique. 
 Le serveur web publique sera dans le SOA car il doit être accessible de l'extérieur et le serveur de base de données est dans la trusted zone.
 
