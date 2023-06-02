@@ -7,7 +7,7 @@ Une fois déployé, notre service mail peut être sujet à plusieurs attaques, d
 
 * (D)DoS : Denis of Services. Il se peut que notre serveur mail ne puisse répondre à une trop grosse quantité de mail. C'est de cette manière qu'on parvient à faire du Dos, en envoyant une quantité suffisamment grande de données pour que le serveur ne parvienne pas à suivre et plante.
 
-* Phishing : Il s'agit d'envoi de mail malveillant visant à tromper les utilisateurs afin de récupérer des informations personnelles sur lui. Ces informations peuvent être par exemple son nom d'utilisateur ou encore son mot de passe. Ces emails de phishing peuvent sembler de confiance provenant d'entreprise d'apparence légitime, diminuant de la sorte la vigilance des victimes pensant avoir affaire à un mail officiel. Un autre moyen de faire du phishing consiste en l'envoi de lien cliquable malveillant ou encore de pièces jointes frauduleuses.
+* Phishing : Il s'agit d'envoi de mail malveillant visant à tromper les utilisateurs afin de récupérer des informations personnelles sur lui. Ces informations peuvent être par exemple son nom d'utilisateur ou encore son mot de passe. Ces emails de phishing peuvent sembler de confiance provenant d'entreprise d'apparence légitime, diminuant de la sorte la vigilance des victimes pensant avoir à faire à un mail officiel. Un autre moyen de faire du phishing consiste en l'envoi de lien cliquable malveillant ou encore de pièces jointes frauduleuses.
 
 * Spoofing : ceci consiste à se faire passer pour quelqu'un d'autre en usurpant l'adresse email d'autres utilisateurs. Cette attaque peut mener à d'autres attaques, comme par exemple des attaques de phishing en utilisant l'adresse email d'apparence inoffensive.
 
@@ -26,7 +26,7 @@ Nous devons protéger les éléments suivants:
 
 # Contre-mesure des risques identifiés ci-dessus
 
-Pour nous protéger des attaques citées auparavant, nous pouvons mettre en place différentes chose:
+Pour nous protéger des attaques citées auparavant, nous pouvons mettre en place différentes choses:
 
 * (D)DoS :
 
@@ -38,15 +38,15 @@ Afin de nous protéger contre le spam, nous pouvons installer **[spamassassin](h
 
 * Chiffrement :
 
-Afin d'éviter qu'une puisse comprendre le contenu d'un message si ce dernier est intercepté, il nous faut du chiffrement. Nous pouvons ajouter, par exemple, un certificat TLS afin de chiffrer notre communication. D'autre méthodes sont également possibles, comme le fait de passer par du chiffrement avec S-MIME ou PGP.
+Afin d'éviter qu'un attaquant puisse comprendre le contenu d'un message si ce dernier est intercepté, il nous faut du chiffrement. Nous pouvons ajouter, par exemple, un certificat TLS afin de chiffrer notre communication. D'autre méthodes sont également possibles, comme le fait de passer par du chiffrement avec S-MIME ou PGP.
 
 * SPF, DMARC et DKIM :
 
-Ce sont tous 3 des mécanismes afin d'éviter le spam. Ils possèdent tous des fonctionnalitées qui sont détailler dans la configuration ci dessous.
+Ce sont tous 3 des mécanismes afin d'éviter le spam. Ils possèdent tous des fonctionnalités qui sont détaillées dans la configuration ci dessous.
 
 * Open relay :
 
-Open relay est un serveur acceptant de répondre à tous les demandes d'envoi d'email, même ceux provenant d'en dehors du domaine. Ceci est problèmatique car il peut donc être générateur de spam, et par conséquent être blacklisté également.
+Open relay est un serveur acceptant de répondre à toutes les demandes d'envoi d'email, même celles provenant d'en dehors du domaine. Ceci est problématique car il peut donc être générateur de spam, et par conséquent être blacklisté également.
 Nous devons le configurer afin que ce dernier ne soit pas Open relay
 
 
@@ -62,9 +62,9 @@ DOS | ++ | +++ | élevé | Configuration du firewall chez l'hébergeur / fail2ba
 Man in the middle | + | ++ | élevé | chiffrement des données
 
 
-- Pour ce qui est de la menace du SPAM, il est essentiel que notre serveur mail ne soit pas générateur de spam. Si cette possibilitée se produisait, notre serveur mail devrait sans trop de doute être blacklisté rendant l'envoie de mail impossible, car bloqué. Les emails envoyés de notre domaine peuvent aussi être notifié en tant que spam, posant probème quand à la pleine utilisation de notre service ([6](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-6)).
-- Niveau DoS, il est nécessaire que notre serveur mail soit disponible, afin de pouvoir l'utiliser tout simplement. La mise en place de mesure de sécuritée pour le protéger est donc plus que primordiale.
-- Afin d'empêcher l'intrusion d'individu lors de la communication entre deux utilisateurs de notre serveur mail, il est nécessaire que les communications soient chiffrés, rendant leurs interpretations beaucoup plus compliquées.
+- Pour ce qui est de la menace du SPAM, il est essentiel que notre serveur mail ne soit pas générateur de spam. Si cette possibilité se produisait, notre serveur mail devrait sans trop de doute être blacklisté rendant l'envoi de mail impossible, car bloqué. Les emails envoyés de notre domaine peuvent aussi être notifiés en tant que spam, posant problème quant à la pleine utilisation de notre service ([6](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-6)).
+- Niveau DoS, il est nécessaire que notre serveur mail soit disponible, afin de pouvoir l'utiliser tout simplement. La mise en place de mesure de sécurité pour le protéger est donc plus que primordial.
+- Afin d'empêcher l'intrusion d'individu lors de la communication entre deux utilisateurs de notre serveur mail, il est nécessaire que les communications soient chiffrés, rendant leurs interprétations beaucoup plus compliquéess.
 
 
 
@@ -90,7 +90,7 @@ Preuve de l'implémentation de SPF pour notre domaine : mmes-1.ephec-ti.be
 
 ## DMARC
 
-Pour configurer DMARC, nous avons également ajouter au fichier de zone un champs TXT précisant quoi faire en cas de problème de validation des mails. 
+Pour configurer DMARC, nous avons également ajouter au fichier de zone un champ TXT précisant quoi faire en cas de problème de validation des mails. 
 
 Voici le champs TXT pour DMARC que nous avons implémenter dans le cadre du projet : 
 
@@ -110,7 +110,7 @@ Il précise quoi faire du mail problématique. Plusieurs options sont possibles:
 
 ### pct
 
-Précise le pourcentage de filtrages des mails entrants
+Précise le pourcentage de filtrage des mails entrants
 
 ### rua 
 
@@ -137,15 +137,15 @@ Par la suite, nous testons le service, afin de vérifier que ce dernier se lance
 
 ``` service opendkim start ```
 
-nous ne sommes jamais parvenu à le lancer. C'est pourquoi nous avons installer **systemctl**
+nous ne sommes jamais parvenu à le lancer. C'est pourquoi nous avons installé **systemctl**
 
 ```apt install systemctl```
 
 Par la suite, grâce à systemctl, nous sommes parvenu à lancer le service (_systemctl start opendkim_). Il faut à présent le configurer.
 
-Nous commencer par créer un dossier nommé **opendkim**.
+Nous commençons par créer un dossier nommé **opendkim**.
 
-C'est à l'intérieur de celui ci que nous allons créer les fichiers nécessaire à la mise en place d'opendkim.
+C'est à l'intérieur de celui ci que nous allons créer les fichiers nécessaires à la mise en place d'opendkim.
 
 1) Nous commençons par nous rendre dans ce dossier et nous utilisons la commande pour nous générer une paire de clé nécessaire à opendkim: 
 
@@ -163,7 +163,7 @@ Cette commande nous crée deux clés. Une nommée _mail.private_  et l'autre _ma
 
 3) Nous récupérons le contenu du fichier **mail.txt**
 
-Nous allons collé le contenu de cette clé dans notre fichier de zone de notre SOA public.
+Nous allons coller le contenu de cette clé dans notre fichier de zone de notre SOA public.
 
 exemple: 
 ![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/54ebafc7-a3f8-45aa-8577-e372aa07d9ff)
@@ -171,7 +171,7 @@ exemple:
 
 4) Passons à la configuration de notre fichier de configuration d'opendkim
 
-On édite le fichier /etc/opendkim.conf et nous l'adaptons à notre projet (à prioris, toute les lignes changées sont identiques à tous les projets opendkim, aucune ligne changée n'est uniquement pour notre domaine)
+On édite le fichier /etc/opendkim.conf et nous l'adaptons à notre projet (à priori, toutes les lignes changées sont identiques à tous les projets opendkim, aucune ligne changée n'est uniquement pour notre domaine)
 
 Le fichier opendkim.conf est disponible [ici](https://github.com/Ma-Leclercq/Admin2/blob/main/mail/opendkim/opendkim.conf).
 
@@ -197,7 +197,7 @@ Dans ce fichier, nous allons préciser l'emplacement de la clé privé:
 
 ```mail._domainkey.mmes-1.ephec-ti.be mmes-1.ephec-ti.be:mail:/etc/opendkim/mail.private```
 
-Encore une fois, KeyTable a inclus à notre fichier opendkim.conf
+Encore une fois, KeyTable est à inclure dans notre fichier opendkim.conf
 
 8) Création du fichier [SigningTable](https://github.com/Ma-Leclercq/Admin2/blob/main/mail/opendkim/SigningTable) 
 
@@ -220,17 +220,17 @@ non_smtpd_milters = inet:127.0.0.1:8891
 
 10) Vérification
 
-Nous redémarrons à présent le service postfix et opendkim, et nous pouvons constaté qu'opendkim est convenablement configuré:
+Nous redémarrons à présent le service postfix et opendkim, et nous pouvons constater qu'opendkim est convenablement configuré:
 
 ![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/ec302a48-9184-4077-9c8c-0c7898cc96c4)
 
-Comme on peut le voir, opendkim a bien signer le mail, ce qui confirme la configuration de DKIM
+Comme on peut le voir, opendkim a bien signé le mail, ce qui confirme la configuration de DKIM
 
 [source](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-2)
 
 ## Chiffrement
 
-Pour le chiffrement, nous avons utiliser **certbot** afin d'obtenir un certificat, et de l'utiliser lors des échanges afin de chiffrer les échanges mails.
+Pour le chiffrement, nous avons utilisé **certbot** afin d'obtenir un certificat, et de l'utiliser lors des échanges afin de les chiffrer.
 
 Nous pouvons aller vérifier STMPS avec la commande suivante ([8](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-8)):
 
@@ -251,7 +251,7 @@ Et quand nous envoyons un mail à un serveur mail (dans cet exemple gmail), nous
 
 ## Spamassassin
 
-Il s'agit d'une logiciel permettant de lutter contre le spam. Il est à installer et configurer sur notre machine. Spamassassin se base sur des tests sur le contenu et les objets de chaque mail. A la fin des tests, le mail obtient un certain nombre de point. Plus ce nombre est élevé, plus le mail à des chances d'être du spam
+Il s'agit d'un logiciel permettant de lutter contre le spam. Il est à installer et configurer sur notre machine. Spamassassin se base sur des tests sur le contenu et les objets de chaque mail. À la fin des tests, le mail obtient un certain nombre de point. Plus ce nombre est élevé, plus le mail a des chances d'être du spam
 
 étapes de configuration de spamassassin: 
 
@@ -259,7 +259,7 @@ Il s'agit d'une logiciel permettant de lutter contre le spam. Il est à installe
 
 ```apt update && apt upgrade -y```
 
-2) Instalation de spamassassin
+2) Installation de spamassassin
 
 ```apt install spamassassin spamc -y```
 
@@ -270,7 +270,7 @@ Avant d'aller plus loin, nous allons vérifier que spamassassin est correctement
 
 4) Créations d'une compte et d'un groupe spamassassin
 
-Nous passons à la création d'un group appeler __spamd__ et nous lui ajoutons l'utilisateur __spamd__ :
+Nous passons à la création d'un group appelé __spamd__ et nous lui ajoutons l'utilisateur __spamd__ :
 
 
 ```
@@ -310,7 +310,7 @@ Notre fichier master.cf est disponible [ici](fichier /etc/postfix/master.cf)
 
 7) Redémarrage des services 
 
-Afin de tester notre nouvelle configuration nouvelle crée, nous devons redémarrer nos services : 
+Afin de tester notre nouvelle configuration, nous devons redémarrer nos services : 
 
 ```
 systemctl restart spamassassin
@@ -335,7 +335,7 @@ chmod -R 755 /etc/postfix
 
 9) Validation
 
-Afin de valider la configuration de spamassassin, nous allons envoyé un mail contenant du spam afin de vérifier que notre serveur mail le détecte bien comme spam.
+Afin de valider la configuration de spamassassin, nous allons envoyer un mail contenant du spam afin de vérifier que notre serveur mail le détecte bien comme spam.
 
 Le corps de l'en-tête sera le suivant : 
 
@@ -348,13 +348,13 @@ XJS*C4JDBQADN1.NSBN3*2IDNEN*GTUBE-STANDARD-ANTI-UBE-TEST-EMAIL*C.34X
 ![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/a0c08eee-723c-4247-b458-482c159737a2)
 
 
-Comme nous pouvons le voir, ce mail a bien été détecter comme spam.
+Comme nous pouvons le voir, ce mail a bien été détecté comme spam.
 
 [source](https://github.com/Ma-Leclercq/Admin2/wiki/Bibliographie#source-3)
 
 ## Non Open Relay
 
-Nous voyons bien qu'avec l'outil [MXToolBox] que notre serveur mail n'est pas Open Relay :
+Nous voyons bien, grâce à l'outil [MXToolBox] que notre serveur mail n'est pas Open Relay :
 
 ![image](https://github.com/Ma-Leclercq/Admin2/assets/64102236/3de7584d-776f-40ca-9ba7-6da0286ebeb2)
 
@@ -372,12 +372,12 @@ Comme on peut le constater, notre service mail est bien protéger.
 ## Au long terme
 
 
-Pour assurer la disponibilitée et l'efficacité de notre service dans le temps, nous devons :
+Pour assurer la disponibilité et l'efficacité de notre service dans le temps, nous devons :
 
-- Bien mettre à jour nos version de logiciels, serveurs mail ainsi que notre système d'exploitation. En effet, beaucoup de mise à jour corrigent les vulnérabilitées connues, rajoutant une couche de sécuritée.
-- Surveillé les logs. Ils possèdent l'activitée de notre service mail. Les consultés permet donc de se rendre compte des éventuels problèmes, et nous permettera des les résoudre rapidement.
-- Nous devons également s'assurer d'effectuer régulierement des sauvergardes en cas de soucis. En effet, le fait d'avoir des points de restore récent permet de rétablir le service après une attaque ou une défaillance matérielle.
-- Aller régulierement consulter les services d'analyse, tel que MXToolBox afin de prendre de manière récurente connaissance des faiblesses potentielles de notre service mail.
+- Bien mettre à jour nos version de logiciels, serveurs mail ainsi que notre système d'exploitation. En effet, beaucoup de mise à jour corrigent les vulnérabilités connues, rajoutant une couche de sécurité.
+- Surveiller les logs. Ils possèdent l'activité de notre service mail. Les consulter permet donc de se rendre compte des éventuels problèmes, et nous permettra de les résoudre rapidement.
+- Nous devons également s'assurer d'effectuer régulièrement des sauvegardes en cas de soucis. En effet, le fait d'avoir des points de restore récent permet de rétablir le service après une attaque ou une défaillance matérielle.
+- Aller régulièrement consulter les services d'analyse, tel que MXToolBox afin de prendre, de manière récurrente, connaissance des faiblesses potentielles de notre service mail.
 - Mettre à jour les certificats TLS
 
 
