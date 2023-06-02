@@ -1,4 +1,8 @@
+Auteur : **Carlier Logan**
 
+
+Classe : **2TM-MES-1**
+-----------
 # Identification des risques
 
 
