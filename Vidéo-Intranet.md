@@ -1,1 +1,1 @@
-Vidéo intranet
+Voici [ici](https://www.youtube.com/watch?v=-2pezeYNjp0) la vidéo portant sur le service interne.
