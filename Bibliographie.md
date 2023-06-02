@@ -209,4 +209,75 @@ Auteur de l'article: Michael Raymond
 
 Lien de l'article: https://www.varonis.com/fr/blog/lempoisonnement-du-cache-dns
 
+### Web 
 
+### source 1:
+
+Titre de l'article: activer un accès https sur apache
+
+Date de consultation: 2 juin 2023
+
+Auteur de l'article: Vincent liefooghe
+
+Lien de l'article: https://www.vincentliefooghe.net/content/activer-un-acc%C3%A8s-https-sur-apache
+
+### source 2:
+
+Titre de l'article: Qu’est-ce que le defacement ?
+
+Date de consultation: 2 juin 2023
+
+Auteur de l'article: None
+
+Lien de l'article: https://www.oracle.com/fr/security/defacement-attaque-site.html
+
+### source 3:
+
+Titre de l'article: SQL_injection
+
+Date de consultation: 2 juin 2023
+
+Auteur de l'article: None
+
+Lien de l'article: https://en.wikipedia.org/wiki/SQL_injection
+
+### source 4:
+
+Titre de l'article: Cross-site_scripting
+
+Date de consultation: 2 juin 2023
+
+Auteur de l'article: None
+
+Lien de l'article: https://en.wikipedia.org/wiki/Cross-site_scripting
+
+
+### source 5:
+
+Titre de l'article: Sécurité des sites web : les 5 problèmes les plus souvent constatés
+
+Date de consultation: 2 juin 2023
+
+Auteur de l'article: None
+
+Lien de l'article: https://www.cnil.fr/fr/securite-des-sites-web-les-5-problemes-les-plus-souvent-constates
+
+### source 6:
+
+Titre de l'article: Comprendre les vulnérabilités web en 5 min – Episode #7 : Manque de contrôle d’accès
+
+Date de consultation: 2 juin 2023
+
+Auteur de l'article: None
+
+Lien de l'article: https://www.vaadata.com/blog/fr/comprendre-les-vulnerabilites-web-en-5-min-episode-7-manque-de-controle-dacces/
+
+### source 7:
+
+Titre de l'article: Qu'est-ce qu'une attaque DDoS ?
+
+Date de consultation: 2 juin 2023
+
+Auteur de l'article: None
+
+Lien de l'article:https://www.akamai.com/fr/glossary/what-is-ddos#:~:text=Une%20attaque%20DDoS%2C%20ou%20par,de%20l%27empêcher%20de%20fonctionner.
